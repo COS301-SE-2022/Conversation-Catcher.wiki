@@ -5,3 +5,4 @@
 * [Software Requirements](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Tool-Requirements)
 * [Hosting](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Hosting)
 * [Storage](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Storage)
+## [Meet the Team!](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members)
