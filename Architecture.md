@@ -21,7 +21,7 @@
 │           ├── environments
 │   ├── client-e2e // end-to-end testing
 ```
-### Option 1
+### libs option 1
 ```
 ├── libs
 │   ├── services 
@@ -39,7 +39,7 @@
 │       ├── Page1 // uses api to get interact with services
 │       ├── Page2
 ```
-### Option 2
+### libs option 2
 ```
 ├── libs
 │   ├── services 
