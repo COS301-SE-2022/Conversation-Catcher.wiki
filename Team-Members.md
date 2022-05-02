@@ -8,3 +8,13 @@
 ## Roles during the capstone project
 
 ***
+# Rina Rene du Toit - u20450533
+## Photo
+
+## Description
+
+## Accounts
+
+## Roles during the capstone project
+
+***
