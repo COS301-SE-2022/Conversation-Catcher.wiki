@@ -2,6 +2,11 @@ Overview of the architecture used for the project:
 ## High level overview of folder structure
 ```
 ├── apps
+├── libs
+```
+### apps folder
+```
+├── apps
 │   ├── api 
 │       ├── src
 │           ├── app
