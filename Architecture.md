@@ -15,7 +15,7 @@ Overview of the architecture used for the project:
 │           ├── environments
 │   ├── client-e2e // end-to-end testing
 ├── libs
-│   ├── api 
+│   ├── services 
 │       ├── shell
 │           ├── src
 │               ├── feature
