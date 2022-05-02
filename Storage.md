@@ -1,0 +1,1 @@
+This page shows how the database is accessed and how the documents are structured. It can also contain how we will handle state management/local storage
