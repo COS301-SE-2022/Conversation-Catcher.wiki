@@ -5,4 +5,8 @@
 * [Software Requirements](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Tool-Requirements)
 * [Hosting](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Hosting)
 * [Storage](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Storage)
-## [Meet the Team!](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members)
+## Meet the Team!
+* [Rina](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members#rina-rene-du-toit---u20450533-team-lead)
+* [James](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members#james-butler---u20437863)
+* [Klara](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members#klara-meyer---u20428082)
+* [Xander](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Team-Members#xander-coetzer---u20465026)
