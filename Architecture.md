@@ -27,7 +27,6 @@ Overview of the architecture used for the project:
 │           ├── services // Implements the service
 |       ├── Service 2
 │   ├── client
-│       ├── section-within-application
-│           ├── Page1 // Indicate feature name
-│           ├── Page2
+│       ├── Page1 // Indicate feature name
+│       ├── Page2
 ```
