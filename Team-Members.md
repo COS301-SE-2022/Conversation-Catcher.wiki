@@ -33,3 +33,12 @@ Project manager and API engineer for team Cobol that worked on the Company Explo
 ## Roles during the capstone project
 
 ***
+
+# Xander Coetzer - u20465026
+## Photo
+
+## Description
+
+## Accounts
+
+## Roles during the capstone project
