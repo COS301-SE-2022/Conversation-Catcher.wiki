@@ -1,4 +1,3 @@
-# SRS
 # 1. Introduction to Document 
 ## 1.1. Purpose of Product 
 The conversation catcher is used to record a conversation and convert it into structured text that can be analysed to extract the main and important ideas of the conversation.
