@@ -18,3 +18,14 @@
 ## Roles during the capstone project
 
 ***
+
+# Klara Meyer - u20437863
+## Photo
+
+## Description
+
+## Accounts
+
+## Roles during the capstone project
+
+***
