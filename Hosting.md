@@ -1,0 +1,1 @@
+This page will explain how hosting is handled and uptime is monitored
