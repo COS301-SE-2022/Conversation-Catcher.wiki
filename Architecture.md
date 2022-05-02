@@ -14,8 +14,6 @@ Overview of the architecture used for the project:
 │           ├── assets
 │           ├── environments
 │   ├── client-e2e // end-to-end testing
-```
-```
 ├── libs
 │   ├── api 
 │       ├── shell
