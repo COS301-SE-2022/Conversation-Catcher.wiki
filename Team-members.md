@@ -1,1 +1,0 @@
-Members of the team working on the project.
