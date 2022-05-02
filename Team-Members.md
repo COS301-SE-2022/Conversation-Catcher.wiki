@@ -8,7 +8,7 @@
 ## Roles during the capstone project
 
 ***
-# Rina Rene du Toit - u20450533
+# Rina Rene du Toit - u20450533 (Team Lead)
 ## Photo
 
 ## Description
