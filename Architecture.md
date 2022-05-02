@@ -1,4 +1,4 @@
-Overview of the architecture used for the project:
+## Overview of architecture
 ## High level overview of folder structure
 ```
 ├── apps
