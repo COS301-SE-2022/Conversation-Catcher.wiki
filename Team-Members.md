@@ -6,7 +6,7 @@
 ## Accounts
 * Email: u20437863@tuks.co.za
 * LinkedIn: https://www.linkedin.com/in/james-butler-59b497239/
-* GitHub: https://github.com/
+* GitHub: https://github.com/u20437863-James-Butler
 ## Roles during the capstone project
 
 ***
