@@ -4,7 +4,9 @@
 ## Description
 
 ## Accounts
-
+Email: u20437863@tuks.co.za
+LinkedIn: https://www.linkedin.com/in/james-butler-59b497239/
+Github: https://github.com/
 ## Roles during the capstone project
 
 ***
