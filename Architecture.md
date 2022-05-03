@@ -46,11 +46,7 @@
 │       ├── AI Service //Contains a specific service
 |       ├── Other Service
 │   ├── api
-│       ├── AI Service //Contains a specific service
-|       ├── Other Service
 │   ├── repository 
-│       ├── AI Service //Contains a specific service
-|       ├── Other Service
 │   ├── client
 │       ├── Page1 // uses api to get interact with services
 │       ├── Page2
