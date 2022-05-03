@@ -22,7 +22,7 @@
 │           ├── environments
 │   ├── client-e2e // end-to-end testing
 ```
-### libs option 1
+### libs
 ```
 ├── libs
 │   ├── services 
@@ -35,18 +35,6 @@
 │           ├── api // Provides access to the service
 │           ├── repository // Repositories for database data 
 │           ├── services // Implements the service
-│   ├── client
-│       ├── Page1 // uses api to get interact with services
-│       ├── Page2
-```
-### libs option 2
-```
-├── libs
-│   ├── service
-│       ├── AI Service //Contains a specific service
-|       ├── Other Service
-│   ├── api
-│   ├── repository 
 │   ├── client
 │       ├── Page1 // uses api to get interact with services
 │       ├── Page2
