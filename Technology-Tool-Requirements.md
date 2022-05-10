@@ -1,11 +1,9 @@
 ## Frontend
 * React Native
-* Vue Native
 ## Api
 * GraphQL
 ## Backend
 * NestJS
-* Nuxt
 ## Database
 * MongoDB
 ## Hosting
