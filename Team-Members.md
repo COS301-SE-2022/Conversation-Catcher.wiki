@@ -46,11 +46,12 @@ In sprint 1, I will fill the roles of designer as well as UI engineer.
 # Xander Coetzer - u20465026
 
 ## Description
-
+I am a motivated final year BSc Computer Science student with a passion for code. I love solving problems and coming up with new, out of the box, solutions to problems. My interests include Artificial Intelligence, Cybersecurity and Theoretical Computing.
 ## Accounts
 * email: u20465026@tuks.co.za
-* LinkedIn: 
-* GitHub: https://github.com/
+* LinkedIn: https://www.linkedin.com/in/xander-coetzer-7487081b2/
+* GitHub: https://github.com/Xander-FP
 ## Roles during the mini project
-
+For the mini project I fulfilled the role of api-engineer. This entailed creating the api-endpoints for the student-profiles feature and creating unit tests for the modules I wrote. I also assisted our tester with creating integration tests.
 ## Roles during the capstone project
+In the first sprint I am responsible for setting up the repository and github actions for CI/CD. Furthermore I am helping with the implementation of the ui. 
