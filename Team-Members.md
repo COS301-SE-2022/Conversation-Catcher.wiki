@@ -31,13 +31,13 @@ During this project my role is a developer. I will be working on the UI implemen
 
 # Klara Meyer - u20428082
 ## Description
-
+I am a final year BSc Computer Science student. I am interested in Artificial Intelligence, as well as Data Science.
 ## Accounts
 * email: u20428082@tuks.co.za<br>
 * LinkedIn: https://www.linkedin.com/in/klara-meyer-b91497239/<br>
 * GitHub: https://github.com/KlaraMeyer0
 ## Roles during the mini project
-I fulfilled the role of business analyst during the mini project. Thus, I was responsible for doing research as well formulating the functional requirements and signing off on our feature based on my acceptance criteria. I also created all of our feature's documentation.
+I fulfilled the role of business analyst during the mini project. Our team's mini project feature was Student Shorts: a social feature for students. I was responsible for doing research as well formulating the functional requirements and signing off on our feature based on my acceptance criteria. I also created all of our feature's documentation.
 ## Roles during the capstone project
 In sprint 1, I will fill the roles of designer as well as UI engineer.
 
