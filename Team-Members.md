@@ -48,7 +48,9 @@ In sprint 1, I will fill the roles of designer as well as UI engineer.
 ## Description
 
 ## Accounts
-
+* email: u20465026@tuks.co.za
+* LinkedIn: 
+* GitHub: https://github.com/
 ## Roles during the mini project
 
 ## Roles during the capstone project
