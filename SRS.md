@@ -44,7 +44,7 @@ Users can then share the conversation with each other so that they both have acc
 ## 3.4. Quality Requirements
 
 ## 3.5. Class Diagram/Domain Model
-
+![Conversation Catcher Class Diagram](https://user-images.githubusercontent.com/93278847/167840195-9a9ce77a-c499-45a3-97c1-7e7c0090a325.png)
 ## 3.6. Subsystems
 
 ## 3.7. Traceability Matrix
