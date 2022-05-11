@@ -43,4 +43,10 @@ Users can then share the conversation with each other so that they both have acc
 
 ## 3.4. Quality Requirements
 
+## 3.5. Class Diagram/Domain Model
+
+## 3.6. Subsystems
+
+## 3.7. Traceability Matrix
+
 # 4. Appendices
