@@ -39,13 +39,15 @@ Users can then share the conversation with each other so that they both have acc
 3. Some text analysis functions on the conversation would be extremely helpful such as indicating the tone by using sentiment analysis etc.
 4. Searching your whole library for a specific idea should be the final feature, the algorithm should then look for closely related ideas and topics within every recorded conversation and display the results in a way easy to consume since you only want a specific idea you don’t want to read hundreds of conversations.
 5. The system can then also give a summary of the meeting or conversation and highlight the most important points by making use of natural language processing combined with other technologies or algorithms.
-## 3.3. Performance Requirements
-
-## 3.4. Quality Requirements
-
-## 3.5. Class Diagram/Domain Model
+## 3.3. Performance/Quality Requirements
+* The project must be scalable. 
+* The project must be secure. 
+* The project must be reliable.
+* The project must be compatible with IOS and Android
+* The project must have a loosely coupled service layer
+## 3.4. Class Diagram/Domain Model
 ![Conversation Catcher Class Diagram](https://user-images.githubusercontent.com/93278847/167840195-9a9ce77a-c499-45a3-97c1-7e7c0090a325.png)
-## 3.6. Subsystems
+## 3.5. Subsystems
 * Client
     * UI
         * Authentication
@@ -63,6 +65,7 @@ Users can then share the conversation with each other so that they both have acc
         * Speech to Text
         * Summarizer
     * Database Manager
-## 3.7. Traceability Matrix
+    * Searcher
+## 3.6. Traceability Matrix
 
 # 4. Appendices
