@@ -23,6 +23,7 @@ The users of the system are people who wish to convert a recording to a pdf. One
 * The translation service should be loosely coupled with system design so that it can easily be integrated into other platforms.
 
 ## 2.6. Assumptions and Dependencies
+We assume that the speech that is given to convert to text we assume that the audio is of good enough quality and what is said is of a good enough qaulity that we can use if for functionality like summarising it.
 
 # 3. Specific Requirements 
 ## 3.1. External Interface Requirements 
