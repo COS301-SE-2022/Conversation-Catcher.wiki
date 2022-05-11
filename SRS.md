@@ -13,7 +13,16 @@ Conversation catcher is a mobile app that can be used in corporate environments 
 The app allows users to record a conversation/meeting or upload a recording to the app. This recording will be translated and summarised in the app to produce a pdf that the user can view. This pdf can be downloaded and shared with other users. Additionally, an idea can be searched and all conversations where that idea was discussed will be included.
 
 ## 2.3. Use Case Diagrams 
-For every subsystem there is a use case diagram.
+* Use case diagram for Settings on the home page
+> ![image](https://user-images.githubusercontent.com/93422607/167957141-5bcdfd69-177d-4ab0-8d8c-2ae49a385c46.png)
+* Use case diagram for Record on the home page
+> ![image](https://user-images.githubusercontent.com/93422607/167957379-a6246de3-4a97-4d14-b005-0057a91d2230.png)
+* Use case diagram for the login page
+> ![image](https://user-images.githubusercontent.com/93422607/167957495-fb4ee018-2047-4f0e-bbd1-4a2dd72b2344.png) 
+* Use case diagram for the signup page
+> ![image](https://user-images.githubusercontent.com/93422607/167957548-85b7a4b8-5032-414a-8967-57f27d6e6218.png) 
+* Use case diagram for the view-all pdf page
+> ![image](https://user-images.githubusercontent.com/93422607/167957579-fd98bc37-43f9-4e44-a6fc-7411d4560bf0.png) 
 
 ## 2.4. User Characteristics 
 The users of the system are people who wish to convert a recording to a pdf. One specific use case would be to use the app to automatically take minutes of a meeting and record for example what was said in a development meeting. Another would be a student who records their online lecture and uses the app to convert what was said to a pdf that they can then use to make notes based on the lecture.
