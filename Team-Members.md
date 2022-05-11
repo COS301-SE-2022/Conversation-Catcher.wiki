@@ -1,6 +1,4 @@
 # Rina Rene du Toit - u20450533 (Team Lead)
-## Photo
-
 ## Description
 I am a final year BSc Computer Science student.
 ## Accounts
@@ -14,8 +12,6 @@ Team lead for Capstone project.
 ***
 
 # James Butler - u20437863
-## Photo
-
 ## Description
 I am a final year BSc Computer Science student. I am very interested in Artificial Intelligence and Cybersecurity.
 ## Accounts
@@ -30,8 +26,6 @@ During this project my role is a developer. I will be working on the UI implemen
 ***
 
 # Klara Meyer - u20428082
-## Photo
-
 ## Description
 
 ## Accounts
@@ -43,7 +37,6 @@ During this project my role is a developer. I will be working on the UI implemen
 ***
 
 # Xander Coetzer - u20465026
-## Photo
 
 ## Description
 
