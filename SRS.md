@@ -43,15 +43,22 @@ We assume that the speech that is given to convert to text we assume that the au
 ### 3.1.3. Software Interfaces 
 
 ## 3.2. Functional Requirements
-1. Users should be able to record a conversation over an application or upload a recording that the app then converts the audio to text.
-2. The text that the app creates needs to be in a readable format such as a pdf.
-3. The user should have the option to save the text on the application or on the device.
-4. The text must be visible on the application for easy access.
-5. The test generated should be able to be removed.
-6. Users can then share the conversation with each other so that they both have access to it.
-7. Some text analysis functions on the conversation would be extremely helpful such as indicating the tone by using sentiment analysis etc.
-8. Users should be able to search their whole library for a specific idea, the algorithm should then look for closely related ideas and topics within every recorded conversation and display the results in a way easy to consume.
-9. The system should then give a summary of the meeting or conversation and highlight the most important points by making use of natural language processing combined with other technologies or algorithms.
+ 1. The system will be able to receive an audio file as input.<br/>
+     1.1. The system will allow users to record an audio file.<br/>
+     1.2. The system will allow users to upload an audio file.
+ 2. The system will allow users to search their library<br/>
+     2.1. The system will allow users to search by name of pdf<br/>
+     2.2. The system will allow users to search for a specific idea.
+ 3. The system will return a text summary of a meeting or conversation.<br/>
+     3.1. The system will return the summary in a readable format such as a pdf.<br/>
+        3.1.1 The system will display the text/pdf in the application for easy access.
+     3.2. The system will allow the user to save the text/pdf.<br/>
+         3.2.1. The system will allow users to save text/pdf on the cloud.<br/>
+         3.2.2. The system will allow users to save text/pdf on the device.<br/>
+    3.3. The system will allow users to delete the text/pdf.<br/>
+    3.4. The system will allow users to share the pdf with others so that all parties have access to it.<br/>
+    3.5. The system will indicate the tone used when converting an audio file to text.<br/>
+    3.6. The system will highlight the most important points.
 
 ## 3.3. Performance/Quality Requirements
 * The project must be scalable. 
