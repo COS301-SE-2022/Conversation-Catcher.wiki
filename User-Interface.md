@@ -15,6 +15,7 @@
 ![Settings](https://user-images.githubusercontent.com/93339899/167810500-04a3e3e8-8b4a-4b93-b709-cedfa65cc533.png)
 ![Change Email](https://user-images.githubusercontent.com/93339899/167810587-a62b446b-2bff-4756-8cd5-806bbbdc0224.png)
 ![Change password](https://user-images.githubusercontent.com/93339899/167810608-0c65ae85-6118-4e13-ab34-1b963b2abcf0.png)
+![Reset password](https://user-images.githubusercontent.com/93339899/167811811-d70b8f64-fdab-426e-969d-c7a8e87c6e5c.png)
 ![Change Colour](https://user-images.githubusercontent.com/93339899/167810645-c768e1a7-5a36-4fce-bfdc-09d5ff046800.png)
 
 ## Interactive prototype
