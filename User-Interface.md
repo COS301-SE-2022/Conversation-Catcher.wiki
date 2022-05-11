@@ -1,5 +1,5 @@
 ## Design mockups
-<img src="https://user-images.githubusercontent.com/93339899/167809881-5d3e3b26-69a1-4a34-8a61-b3e5cd68d8e9.png" width=50% height=50%>
+![Register](https://user-images.githubusercontent.com/93339899/167809881-5d3e3b26-69a1-4a34-8a61-b3e5cd68d8e9.png)
 ![Log in](https://user-images.githubusercontent.com/93339899/167809904-45b1f618-24cb-4e10-b609-8a662cef6dca.png)
 ![Home](https://user-images.githubusercontent.com/93339899/167809935-a2a85c4e-c364-43a0-8f6e-ff6fdcc3e70c.png)
 ![Recording](https://user-images.githubusercontent.com/93339899/167810011-262d249b-03db-493a-8b1a-2ade93ddaec0.png)
