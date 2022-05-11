@@ -1,3 +1,7 @@
+# Team photo
+
+***
+
 # Rina Rene du Toit - u20450533 (Team Lead)
 ## Description
 I am a final year BSc Computer Science student.
