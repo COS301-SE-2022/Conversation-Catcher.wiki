@@ -73,7 +73,7 @@ We assume that the speech that is given to convert to text we assume that the au
 * The project must have a loosely coupled service layer
 
 ## 3.4. Class Diagram/Domain Model
-![image](https://user-images.githubusercontent.com/93278847/168158179-f40fbb1c-e91e-41b8-9296-14da88c32b8f.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
 
 ## 3.5. Subsystems
 * Client
