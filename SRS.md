@@ -50,11 +50,11 @@ We assume that the speech that is given to convert to text we assume that the au
      * 2.1. The system will allow users to search by name of pdf
      * 2.2. The system will allow users to search for a specific idea.
 * 3.) The system will return a text summary of a meeting or conversation.
-     * 3.1. The system will return the summary in a readable format such as a pdf.
-            * 3.1.1 The system will display the text/pdf in the application for easy access.
-     * 3.2. The system will allow the user to save the text/pdf.
-            * 3.2.1. The system will allow users to save text/pdf on the cloud.
-            * 3.2.2. The system will allow users to save text/pdf on the device.
+     * 3.1. The system will return the summary in a readable format such as a pdf.<br>
+           * 3.1.1 The system will display the text/pdf in the application for easy access.
+     * 3.2. The system will allow the user to save the text/pdf.<br>
+           * 3.2.1. The system will allow users to save text/pdf on the cloud.<br>
+           * 3.2.2. The system will allow users to save text/pdf on the device.
      * 3.3. The system will allow users to delete the text/pdf.
      * 3.4. The system will allow users to share the pdf with others so that all parties have access to it.
      * 3.5. The system will indicate the tone used when converting an audio file to text.
