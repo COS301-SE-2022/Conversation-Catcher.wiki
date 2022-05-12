@@ -21,16 +21,16 @@ Use case diagrams for our system: <br>
 The users of the system are people who wish to convert a recording to a pdf. One specific use case would be to use the app to automatically take minutes of a meeting and record for example what was said in a development meeting. Another would be a student who records their online lecture and uses the app to convert what was said to a pdf that they can then use to make notes based on the lecture.
 
 ## 2.5. User stories
-* As a user, I want to be able to upload audio recordings, such that the recording can be summarised and returned as a pdf.
-* As a user, I want to be able to record a conversation such that the recording can be summarised and returned as a pdf.
-* As a user, I want to be able to update my email and password such that if I get a new email or forget my password it is easy to change.
-* As a user, I want to be able to change the colour scheme of the app, such that I can personalise the app to my liking.
-* As a user, I want to be able to view all my pdfs in a user-friendly manner such that it is easy to identify the conversations that I saved.
-* As a user, I want to be able to delete the pdfs of conversations that I do not need anymore.
-* As a user, I would like to be able to rename my pdfs to allow me to easily find them again.
-* As a user, I want to be able to share the pdfs of my conversations with friends and colleagues so that they can easily view shared meetings/conversations.
-* As a user, I want to be able to set up a list of friends or colleagues to which the pdf of a conversation will be automatically shared such that distribution of meeting summaries are easy. The app should also notify a user when this happens.
-
+Users:
+* Record audio
+* Upload audio
+* Change settings (password, colour scheme, username?,)
+* View pdfs and audios of conversions
+* Delete pdfs of conversions
+* Share pdfs of conversions
+* Rename the pdfs of conversation :}
+* Set up a list of people to automatically share a pdf with after recording.
+* Share pdf with listed users.
 
 ## 2.5. Constraints 
 * The technology used should not have any constraints in terms of licences.
@@ -73,7 +73,7 @@ We assume that the speech that is given to convert to text we assume that the au
 * The project must have a loosely coupled service layer
 
 ## 3.4. Class Diagram/Domain Model
-![Conversation Catcher Class Diagram](https://user-images.githubusercontent.com/93278847/167840195-9a9ce77a-c499-45a3-97c1-7e7c0090a325.png)
+![image](https://user-images.githubusercontent.com/93278847/168158179-f40fbb1c-e91e-41b8-9296-14da88c32b8f.png)
 
 ## 3.5. Subsystems
 * Client
