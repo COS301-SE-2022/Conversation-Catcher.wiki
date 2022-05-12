@@ -84,5 +84,6 @@ We assume that the speech that is given to convert to text we assume that the au
     * Searcher
 
 ## 3.6. Traceability Matrix
+![image](https://user-images.githubusercontent.com/93278847/168106346-8562adb8-a5b3-4c92-91a1-aec6bfe5adc2.png)
 
 # 4. Appendices
