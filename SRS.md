@@ -20,6 +20,18 @@ Use case diagrams for our system: <br>
 ## 2.4. User Characteristics 
 The users of the system are people who wish to convert a recording to a pdf. One specific use case would be to use the app to automatically take minutes of a meeting and record for example what was said in a development meeting. Another would be a student who records their online lecture and uses the app to convert what was said to a pdf that they can then use to make notes based on the lecture.
 
+## 2.5. User stories
+Users:
+* Record audio
+* Upload audio
+* Change settings (password, colour scheme, username?,)
+* View pdfs and audios of conversions
+* Delete pdfs of conversions
+* Share pdfs of conversions
+* Rename the pdfs of conversation :}
+* Set up a list of people to automatically share a pdf with after recording.
+* Share pdf with listed users.
+
 ## 2.5. Constraints 
 * The technology used should not have any constraints in terms of licences.
 * The translation service should be loosely coupled with system design so that it can easily be integrated into other platforms.
