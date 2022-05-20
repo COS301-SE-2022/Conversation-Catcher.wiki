@@ -35,6 +35,9 @@ Users:
 * As a user, I want to be able to share the pdfs of my conversations with friends and colleagues so that they can easily view shared meetings/conversations.
 * As a user, I want to be able to set up a list of friends or colleagues to which the pdf of a conversation will be automatically shared such that distribution of meeting summaries are easy. The app should also notify a user when this happens.
 
+Participant:
+* As a participant in a conversation, I want my contribution to be recorded.
+
 
 ## 2.5. Constraints 
 * The technology used should not have any constraints in terms of licences.
