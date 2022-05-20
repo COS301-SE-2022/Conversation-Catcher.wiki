@@ -14,7 +14,10 @@ The app allows users to record a conversation/meeting or upload a recording to t
 
 ## 2.3. Use Case Diagrams 
 Use case diagrams for our system: <br>
-![image](https://user-images.githubusercontent.com/93422607/168054324-7d3c8ecd-9d77-433c-85da-53325273fd4b.png)
+![image](https://user-images.githubusercontent.com/93422607/169510743-84a7a4ac-ba1b-457c-aa6d-6e5b176c4874.png)
+![image](https://user-images.githubusercontent.com/93422607/169510836-d50c50cd-20c5-4b18-9015-efab1f52d502.png) <br>
+![image](https://user-images.githubusercontent.com/93422607/169511349-c9d90c9f-a4ae-482d-8eb9-e982eacf5fb7.png)
+![image](https://user-images.githubusercontent.com/93422607/169511128-41b804ae-f8db-4d6f-a60d-0284d12ed2a1.png)
 
 
 ## 2.4. User Characteristics 
