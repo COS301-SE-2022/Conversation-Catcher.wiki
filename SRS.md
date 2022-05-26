@@ -76,10 +76,10 @@ We assume that the speech that is given to convert to text we assume that the au
 * The project must be scalable. 
 * The project must be secure. 
 * The project must be reliable.
-* The project must be compatible with IOS and Android
-* The project must have a loosely coupled service layer
+* The project must be 
+* The project must be 
 
-## 3.4. Class Diagram/Domain Model
+## 3.4. Domain Model
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
 
 ## 3.5. Subsystems
@@ -104,5 +104,8 @@ We assume that the speech that is given to convert to text we assume that the au
 
 ## 3.6. Traceability Matrix
 ![image](https://user-images.githubusercontent.com/93278847/168106346-8562adb8-a5b3-4c92-91a1-aec6bfe5adc2.png)
+
+## 3.7. Class Diagram
+
 
 # 4. Appendices
