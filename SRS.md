@@ -74,7 +74,7 @@ We assume that the speech that is given to convert to text we assume that the au
 
 ## 3.3. Performance/Quality Requirements
 * Usability. 
-* reliability.
+* Reliability.
 * Security.
 * Availability.
 * Responsiveness. 
