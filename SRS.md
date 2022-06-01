@@ -73,11 +73,11 @@ We assume that the speech that is given to convert to text we assume that the au
      * 3.6. The system will highlight the most important points.
 
 ## 3.3. Performance/Quality Requirements
-* The project must be scalable. 
-* The project must be secure. 
-* The project must be reliable.
-* The project must be 
-* The project must be 
+* Usability. 
+* reliability.
+* Security.
+* Availability.
+* Responsiveness. 
 
 ## 3.4. Domain Model
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
