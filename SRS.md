@@ -73,11 +73,17 @@ We assume that the speech that is given to convert to text we assume that the au
      * 3.6. The system will highlight the most important points.
 
 ## 3.3. Performance/Quality Requirements
-* Usability. 
-* Reliability.
-* Security.
-* Availability.
-* Responsiveness. 
+* Usability:
+    * The UI must be easily navigable and intuitive such that extensive labels are not necessary.
+* Reliability:
+    * Requests that the client makes to the server should always be received and processed. No request should be discarded.
+    * The client should get a response that corresponds to the request made.
+* Security:
+    * Users should not have access to summaries that they did not make themselves or that were not shared with them.
+* Availability:
+    * The server should have a 95% uptime.
+* Responsiveness:
+    * The UI transitions should not have any noticeable delay.
 
 ## 3.4. Domain Model
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
