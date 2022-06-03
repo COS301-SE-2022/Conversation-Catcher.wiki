@@ -1,5 +1,6 @@
 ## Overview of architecture
-![image](https://user-images.githubusercontent.com/93422607/166261809-23f49b14-4fbb-46a7-8e3a-fd89323c28c3.png)
+![image](https://user-images.githubusercontent.com/93422607/171834586-7d7ad3bc-20f0-4af1-8278-4bde9140d63f.png)
+
 ## High level overview of folder structure
 ```
 ├── apps
