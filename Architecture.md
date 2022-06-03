@@ -1,5 +1,5 @@
 ## Overview of architecture
-![image](https://user-images.githubusercontent.com/93422607/171834586-7d7ad3bc-20f0-4af1-8278-4bde9140d63f.png)
+![image](https://user-images.githubusercontent.com/93422607/171843675-233674c1-bd01-4895-ad77-2697a71d00b4.png)
 ### 4-Tier Architecture
 The 4-Tier Architecture is used as the overarching system architecture to split our system into the four tiers of client/frontend, middleware/api, services and repository. This helps to achieve our quality requirements for security and accessibility.
 ### Model View Controller
