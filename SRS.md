@@ -74,15 +74,35 @@ We assume that the speech that is given to convert to text we assume that the au
 
 ## 3.3. Quality Requirements
 * Usability:
-    * The UI must be easily navigable and intuitive such that extensive labels are not necessary.
+    * The UI must be easily navigable and intuitive.
+        * This is such that extensive labels are not necessary.
+        * It should use intuitive and commonly used icons on buttons.
+        * It should use intuitive gestures e.g. Scrolling.
+    * The UI must be accessible for users that have disabilities.
+        * The buttons should be large with clear borders to assist those with bad vision.
+        * The metadata in components should be useable by screen readers to assist those without sight.
 * Reliability:
-    * Requests that the client makes to the server should always be received and processed. No request should be discarded.
-    * The client should get a response that corresponds to the request made.
+    * There should be sufficient error handling.
+        * If an error occurs due to the system, errors should be given to the user explaining the issue.
+        * If an error occurs due to the user, notifications should be given explaining the correct usage of the app.
+        * No raw error messages from the code should be shown to the user.
+    * Requests that the client makes to the server should always be received and processed.
+        * No request should be discarded.
+        * The client should get a response that corresponds to the request made.
 * Scalability:
+    * The system should be able to handle large numbers of users.
+        * The database needs to handle large numbers of documents.
+            * Document based database is scalable.
+        * Each service should be able to handle multiple concurrent user requests.
+            * Multiprocessing.
+            * Queues.
     * The translation unit and other services need to be loosely coupled.
-    * The database needs to handle large numbers of documents.
+        * This is to allow the translation unit to be used in other similar projects.
 * Availability:
     * The server should have a 95% uptime.
+    * Every sent request should get a response from the server in a timely manner.
+        * A timer should be activated on each request sent.
+        * If no response has been received before the timer reaches 0, the request should be resent.
 * Responsiveness:
     * The UI transitions should not have any noticeable delay.
 
