@@ -78,8 +78,9 @@ We assume that the speech that is given to convert to text we assume that the au
 * Reliability:
     * Requests that the client makes to the server should always be received and processed. No request should be discarded.
     * The client should get a response that corresponds to the request made.
-* Security:
-    * Users should not have access to summaries that they did not make themselves or that were not shared with them.
+* Scalability:
+    * The translation unit and other services need to be loosely coupled.
+    * The database needs to handle large numbers of documents.
 * Availability:
     * The server should have a 95% uptime.
 * Responsiveness:
