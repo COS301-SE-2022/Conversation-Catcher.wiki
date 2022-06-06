@@ -72,7 +72,7 @@ We assume that the speech that is given to convert to text we assume that the au
      * 3.5. The system will indicate the tone used when converting an audio file to text.
      * 3.6. The system will highlight the most important points.
 
-## 3.3. Performance/Quality Requirements
+## 3.3. Quality Requirements
 * Usability:
     * The UI must be easily navigable and intuitive such that extensive labels are not necessary.
 * Reliability:
