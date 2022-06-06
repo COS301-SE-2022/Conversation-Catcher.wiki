@@ -81,6 +81,8 @@ We assume that the speech that is given to convert to text we assume that the au
     * The UI must be accessible for users that have disabilities.
         * The buttons should be large with clear borders to assist those with bad vision.
         * The metadata in components should be useable by screen readers to assist those without sight.
+    * The UI should be responsive.
+        * The UI transitions should not have any noticeable delay.
 * Reliability:
     * There should be sufficient error handling.
         * If an error occurs due to the system, errors should be given to the user explaining the issue.
@@ -103,8 +105,8 @@ We assume that the speech that is given to convert to text we assume that the au
     * Every sent request should get a response from the server in a timely manner.
         * A timer should be activated on each request sent.
         * If no response has been received before the timer reaches 0, the request should be resent.
-* Responsiveness:
-    * The UI transitions should not have any noticeable delay.
+* Responsiveness://change to something better
+
 
 ## 3.4. Domain Model
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
