@@ -1,13 +1,45 @@
 ## Frontend
-* React Native
+* React Native:
+    * Advantages:
+    * Disadvantages:
+* Vue Native:
+    * Advantages:
+    * Disadvantages:
+* Angular:
+    * Advantages:
+    * Disadvantages:
 ## Api
-* GraphQL
+* GraphQL:
+    * Advantages:
+    * Disadvantages:
+* REST:
+    * Advantages:
+    * Disadvantages:
 ## Backend
-* NestJS
+* NestJS: 
+    * Advantages:
+    * Disadvantages:
+* Python:
+    * Advantages:
+    * Disadvantages:
+* .NET: 
+    * Advantages:
+    * Disadvantages:
 ## Database
-* MongoDB
+* MongoDB:
+    * Advantages:
+    * Disadvantages:
+* PostgreSQL:
+    * Advantages:
+    * Disadvantages:
+* 
 ## Hosting
-* Azure
+* Azure:
+    * Advantages:
+    * Disadvantages:
+* AWS:
+    * Advantages:
+    * Disadvantages:
 ## State Management (if needed)
 * Bloc and Cubit
 ## File generation
