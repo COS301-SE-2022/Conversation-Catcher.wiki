@@ -1,11 +1,12 @@
 ## Overview of architecture
 ![image](https://user-images.githubusercontent.com/93422607/171843675-233674c1-bd01-4895-ad77-2697a71d00b4.png)
-### 4-Tier Architecture
-The 4-Tier Architecture is used as the overarching system architecture to split our system into the four tiers of client/frontend, middleware/api, services and repository. This helps to achieve our quality requirements for security and accessibility.
 ### Model View Controller
 MVC is used for the frontend design to increase the usability and responsiveness of our app.
+* Easily expandable because units are loosely coupled which increases scalability.
+* 
 ### Service Oriented
-The service oriented architecture separates the services to self contained units that can be called. It also helps achieve our quality requirements for reliability and accessibility.
+* The service oriented architecture separates the services to self contained units that can be called. 
+* It also helps achieve our quality requirements for reliability and accessibility.
 ## High level overview of folder structure
 ```
 ├── apps
