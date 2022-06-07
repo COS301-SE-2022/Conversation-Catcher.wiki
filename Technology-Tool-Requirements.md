@@ -1,7 +1,9 @@
 ## Frontend
 * React Native:
     * Advantages:
+        * 
     * Disadvantages:
+        * 
 * Vue Native:
     * Advantages:
     * Disadvantages:
@@ -13,6 +15,9 @@
     * Advantages:
     * Disadvantages:
 * REST:
+    * Advantages:
+    * Disadvantages:
+* SOAP:
     * Advantages:
     * Disadvantages:
 ## Backend
