@@ -3,10 +3,16 @@
 ### Model View Controller
 MVC is used for the frontend design to increase the usability and responsiveness of our app.
 * Easily expandable because units are loosely coupled which increases scalability.
-* 
-### Service Oriented
-* The service oriented architecture separates the services to self contained units that can be called. 
-* It also helps achieve our quality requirements for reliability and accessibility.
+* It supports the use of test driven development because tests for different units can be developed independently from one another.
+* There is a separation of concerns that makes the code more maintainable.
+* Usability -> more dynamic -> multiple views -> responsive to user input.
+### Service Oriented 
+* It increases reliability because services can be tested and implemented as separate units.
+* It increases scalability because independent services can change their throughput dynamically.
+* The Service Oriented Architecture allows for loose coupling between services as required by our clients.
+* Allows for easy maintenance.
+* Availability is increased because if one service is down it wont affect any other services.
+* Allows for increased autonomy by ...
 ## High level overview of folder structure
 ```
 ├── apps
