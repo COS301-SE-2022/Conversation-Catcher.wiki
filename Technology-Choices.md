@@ -57,16 +57,35 @@
 ## Backend
 * NestJS: 
     * Description:
+        * Nestjs is a progressive Node.js framework for building efficient, reliable and scalable server-side applications by making use of design patterns.
     * Advantages:
+        * Modular structure
+        * Dependency Injection?
+        * Simplifies testing
+        * Extensible solutions with low coupling
+        * Platform independent -> use nestjs across platforms
+        * Uses latest version of typescript
+        * Fast developement
     * Disadvantages:
+        * Do more research
     * How it fits with the system:
 * Python:
     * Description:
+        * Python is an open source programming language that focusses on code readability. It provides access to frameworks like Django to make web development easier.
     * Advantages:
+        * Easy to learn (Readable)
+        * Good support for Artificial Intelligence which makes the implementation of ML units easier when compared to other languages
+        * Flexible
+
     * Disadvantages:
+        * Slow at runtime
+        * Not great for mobile application development
+        * High memory consumption
+        * Threading issues
     * How it fits with the system:
 * .NET: 
     * Description:
+        * 
     * Advantages:
     * Disadvantages:
     * How it fits with the system:
