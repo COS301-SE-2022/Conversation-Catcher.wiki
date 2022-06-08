@@ -82,27 +82,28 @@ We assume that the speech that is given to convert to text we assume that the au
         * The buttons should be large with clear borders to assist those with bad vision.
         * The metadata in components should be useable by screen readers to assist those without sight.
     * The UI should be responsive.
-        * The UI transitions should not have any noticeable delay.
+        * The UI transitions should not have any delay greater than 200ms.
 * Reliability:
     * There should be sufficient error handling.
+        * Error recovery should take less than 5 seconds.
         * If an error occurs due to the system, errors should be given to the user explaining the issue.
         * If an error occurs due to the user, notifications should be given explaining the correct usage of the app.
         * No raw error messages from the code should be shown to the user.
     * Requests that the client makes to the server should always be received and processed.
         * No request should be discarded.
-        * The client should get a response that corresponds to the request made.
+        * The client should get a response that corresponds to the request.
 * Scalability:
-    * The system should be able to handle large numbers of users.
-        * The database needs to handle large numbers of documents.
+    * The system should be able to handle 100 concurrent user requests.
+        * The database needs to handle at minimum 100 documents per user.
             * Document based database is scalable.
-        * Each service should be able to handle multiple concurrent user requests.
+        * Each service should be able to handle 10 concurrent user requests.
             * Multiprocessing.
             * Queues.
     * The translation unit and other services need to be loosely coupled.
         * This is to allow the translation unit to be used in other similar projects.
 * Availability:
     * The server should have a 95% uptime.
-    * Every sent request should get a response from the server in a timely manner.
+    * Every sent request should get a response from the server in a timely manner, i.e. less than 30 seconds.
         * A timer should be activated on each request sent.
         * If no response has been received before the timer reaches 0, the request should be resent.
 * Autonomy:
