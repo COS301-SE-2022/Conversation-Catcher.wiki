@@ -40,40 +40,61 @@
         * However, the performance issues conflict with the usability quality requirement of our system.
 ## Api
 * GraphQL:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * REST:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * SOAP:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 ## Backend
 * NestJS: 
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * Python:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * .NET: 
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 ## Database
 * MongoDB:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * PostgreSQL:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * 
 ## Hosting
 * Azure:
+    * Description:
     * Advantages:
     * Disadvantages:
+    * How it fits with the system:
 * AWS:
+    * Description:
     * Advantages:
     * Disadvantages:
-## State Management (if needed)
-* Bloc and Cubit
-## File generation
-* Nx
+    * How it fits with the system:
+* Google Cloud:
+    * Description:
+    * Advantages:
+    * Disadvantages:
+    * How it fits with the system:
