@@ -13,6 +13,10 @@ MVC is used for the frontend design to increase the usability and responsiveness
 * Allows for easy maintenance.
 * Availability is increased because if one service is down it wont affect any other services.
 * Allows for increased autonomy by ...
+### Client-Server
+* Increases scalability because the server size can be easily expanded as it is necessary.
+* Increases availability because the server can be run on the cloud and accessed remotely from multiple platforms.
+* Increases reliability because taking and restoring backups are easy.
 ## High level overview of folder structure
 ```
 ├── apps
