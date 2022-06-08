@@ -106,7 +106,8 @@ We assume that the speech that is given to convert to text we assume that the au
         * A timer should be activated on each request sent.
         * If no response has been received before the timer reaches 0, the request should be resent.
 * Autonomy:
-    * 
+    * Once a user has made or uploaded a recording, it should be automatically sent to the API, where it will be processed by the various services without user guidance.
+    * The result of the recording processing should be added to the database automatically and the new PDF should become viewable on the user's app.
 
 
 ## 3.4. Domain Model
