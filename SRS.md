@@ -128,11 +128,10 @@ We assume that the speech that is given to convert to text we assume that the au
 * Server
     * PDF Manager
         * PDF Converter
-    * Processor (Loosely Coupled)
-        * Speech to Text
-        * Summarizer
-    * Database Manager
-    * Searcher
+    * Speech to Text
+    * Summarizer
+    * User Management
+    * Database
 
 ## 3.6. Traceability Matrix
 ![image](https://user-images.githubusercontent.com/93278847/168106346-8562adb8-a5b3-4c92-91a1-aec6bfe5adc2.png)
