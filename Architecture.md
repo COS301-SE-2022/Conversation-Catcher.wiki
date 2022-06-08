@@ -12,7 +12,7 @@ MVC is used for the frontend design to increase the usability and responsiveness
 * The Service Oriented Architecture allows for loose coupling between services as required by our clients.
 * Allows for easy maintenance.
 * Availability is increased because if one service is down it wont affect any other services.
-* Allows for increased autonomy by ... 
+* Allows for increased autonomy because service consumers do not need to know the inner workings of a service to use the service.
 ### Client-Server
 * Increases scalability because the server size can be easily expanded as it is necessary.
 * Increases availability because the server can be run on the cloud and accessed remotely from multiple platforms.
