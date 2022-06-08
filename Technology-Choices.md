@@ -1,12 +1,32 @@
 ## Frontend
 * React Native:
+    * Description:
+        * React Native is mobile development JavaScript framework designed with efficiency as a major concern. It is based on the React framework.
     * Advantages:
-        * 
+        * React Native is designed to use native components from IOS and Android, making it more responsive and usable.
+        * React Native allows for modular code design, allowing it to work well as the view component of the MVC design pattern and be scalable.
+        * Reliability is integrated within React Native's design, allowing for better control over how the system performs.
     * Disadvantages:
-        * 
+        * Due to React Native being a newer framework, based on JavaScript and is open source, security can be difficult to implement.
+        * React Native does not handle large or complex computations well, due to it being based on JavaScript. This may cause performance bottlenecks.
+    * How it fits with the system:
+        * This framework allows for a responsive and usable UI.
+        * Development is quick compared to other frameworks, meaning it integrates well with the Agile approach that we are following. 
+        * It covers the usability, scalability and reliability quality requirements of our system.
+        * This framework can fit well as the View component in the model View Controller design pattern.
+        * The disadvantages of this framework are not relevant to this system as security is not a quality requirement and most complex computation will occur on the server.
 * Vue Native:
+    * Description:
+        * Vue is a progressive JavaScript framework used for the development of user interfaces. Vue Native is a framework based on Vue that allows for native application development for Android and IOS.
     * Advantages:
+        * Vue Native is reactive, allowing for more usability.
+        * Vue Native is designed to use the Model View Controller architectural pattern, which allows it to integrate well with this project's UI.
     * Disadvantages:
+        * Vue Native is a newer framework and so lacks the support and resources of other more established frameworks.
+        * It is more difficult to customize components using Vue Native compared to other frameworks.
+    * How it fits with the system:
+        * This framework is usable for the development of the UI using MVC
+        * However, the lack of support and lack of resources make development with Vue Native slow.
 * Angular:
     * Description:
         * Angular is an open source front-end framework for JavaScript. It is one of the most widely used frameworks. 
@@ -14,9 +34,10 @@
         * Angular was designed using Model View Controller, which is also being used in our UI.
         * Angular allows for dynamic content generation.
     * Disadvantages:
-        * Angular has performance issues when applications are large and complex, causing lag.
+        * Angular has performance issues when applications are large and complex, causing lag during transitions.
     * How it fits with the system:
-        * This framework works well with the Model View Controller design pattern that is being used in the frontend, however, the performance issues conflict with the usability quality requirement.
+        * This framework works well with the Model View Controller design pattern that is being used in the frontend
+        * However, the performance issues conflict with the usability quality requirement of our system.
 ## Api
 * GraphQL:
     * Advantages:
