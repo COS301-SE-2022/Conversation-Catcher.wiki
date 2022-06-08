@@ -122,7 +122,7 @@ We assume that the speech that is given to convert to text we assume that the au
             * Signup
         * Home
             * Record
-            * Settings
+        * Settings
         * PDF Page
     * Recorder System
 * Server
