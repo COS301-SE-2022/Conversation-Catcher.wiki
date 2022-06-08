@@ -32,7 +32,7 @@
         * Angular is an open source front-end framework for JavaScript. It is one of the most widely used frameworks. 
     * Advantages:
         * Angular was designed using Model View Controller, which is also being used in our UI.
-        * Angular allows for dynamic content generation.
+        * Angular allows for dynamic content generation which makes the UI more usable and enhances scalability.
     * Disadvantages:
         * Angular has performance issues when applications are large and complex, causing lag during transitions.
     * How it fits with the system:
