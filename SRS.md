@@ -105,7 +105,8 @@ We assume that the speech that is given to convert to text we assume that the au
     * Every sent request should get a response from the server in a timely manner.
         * A timer should be activated on each request sent.
         * If no response has been received before the timer reaches 0, the request should be resent.
-* Responsiveness://change to something better
+* Autonomy:
+    * 
 
 
 ## 3.4. Domain Model
