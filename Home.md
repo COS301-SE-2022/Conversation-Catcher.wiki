@@ -3,7 +3,7 @@
 * [System Requirements Specification](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/SRS)
 * [Architecture](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Architecture)
 * [UI](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/User-Interface)
-* [Technology Choices](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Tool-Requirements)
+* [Technology Choices](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Choices)
 * [Hosting](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Hosting)
 * [Storage](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Storage)
 * [Git Structure and Organization](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Git-Structure-and-Organization)
