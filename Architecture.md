@@ -1,5 +1,5 @@
 ## Overview of architecture
-![image](https://user-images.githubusercontent.com/93422607/172627623-9634b7df-69e1-44ed-8cc7-f66c043f98d1.png)
+![image](https://user-images.githubusercontent.com/93422607/172628665-046c5acd-00f7-4ef4-b20c-3c13c140812c.png)
 ### Model View Controller
 MVC is used for the frontend design to increase the usability and responsiveness of our app.
 * Easily expandable because units are loosely coupled which increases scalability.
