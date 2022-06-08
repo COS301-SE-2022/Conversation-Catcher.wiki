@@ -1,9 +1,9 @@
 # Welcome to the Conversation-Catcher wiki!
 ## Project Specifications and Documentation
-* [UI](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/User-Interface)
-* [Architecture](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Architecture)
 * [System Requirements Specification](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/SRS)
-* [Software Requirements](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Tool-Requirements)
+* [Architecture](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Architecture)
+* [UI](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/User-Interface)
+* [Technology Requirements](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Technology-Tool-Requirements)
 * [Hosting](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Hosting)
 * [Storage](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Storage)
 * [Git Structure and Organization](https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/Git-Structure-and-Organization)
