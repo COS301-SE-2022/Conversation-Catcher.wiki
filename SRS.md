@@ -112,7 +112,7 @@ We assume that the speech that is given to convert to text we assume that the au
 
 
 ## 3.4. Domain Model
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/93278847/168158314-b1774bd5-807d-4b86-a5b9-ebef1c05b157.png)
+![domain model1](https://user-images.githubusercontent.com/93278847/172717514-484e0a4b-9df9-4ed8-9383-27f7bab36a4e.jpg)
 
 ## 3.5. Subsystems
 * Client
