@@ -1,7 +1,78 @@
 The user manual should start by briefly describing the project in lay-mans terms (avoid technical terms). Include screenshots of the UI (Web, Mobile, etc.) and nicely label each graphic. It is essential to have a logical flow to the document that makes sense. An example user manual will be uploaded to ClickUp for reference purposes. The detailed description of use cases should be only for the use cases that are already implemented (no imaginary or `we may have use cases).
 
 # Project Description
-The conversation catcher is a mobile app that is used to record a conversation and convert it into structured text that can be analysed to extract the main and important ideas of the conversation. Conversation catcher can be used in corporate environments to automatically create minutes for any meeting. This app can also be used as a personal tool to record and summarise any conversation in a structured manner which allows a user to store the key ideas of important conversations. <br><br>
+The conversation catcher is a mobile app that is used to record a conversation and convert it into structured text that can be analysed to extract the main and important ideas of the conversation. Conversation catcher can be used in corporate environments to automatically create minutes for any meeting. This app can also be used as a personal tool to record and summarise any conversation in a structured manner which allows a user to store the key ideas of important conversations. <br>
 The app allows users to record a conversation/meeting or upload a recording to the app. This recording will be translated and summarised in the app to produce a pdf that the user can view. This pdf can be downloaded and shared with other users. Additionally, an idea can be searched and all conversations where that idea was discussed will be included.
 
 # Flow of usage
+![Register](https://user-images.githubusercontent.com/93339899/167809881-5d3e3b26-69a1-4a34-8a61-b3e5cd68d8e9.png)
+<br>
+<br>
+
+![Log in](https://user-images.githubusercontent.com/93339899/167809904-45b1f618-24cb-4e10-b609-8a662cef6dca.png)
+<br>
+<br>
+
+![Home](https://user-images.githubusercontent.com/93339899/167809935-a2a85c4e-c364-43a0-8f6e-ff6fdcc3e70c.png)
+<br>
+<br>
+
+![Recording](https://user-images.githubusercontent.com/93339899/167810011-262d249b-03db-493a-8b1a-2ade93ddaec0.png)
+<br>
+<br>
+
+![Stop Recording](https://user-images.githubusercontent.com/93339899/167810041-9006b903-64aa-4448-b400-61df729d7c6e.png)
+<br>
+<br>
+
+![Upload recording](https://user-images.githubusercontent.com/93339899/167810069-0dbc0d48-3902-4927-a36e-472a5b483795.png)
+<br>
+<br>
+
+![Upload recording file](https://user-images.githubusercontent.com/93339899/167810084-495fa915-f1e6-480c-b225-501b31cfd9b8.png)
+<br>
+<br>
+
+![View All](https://user-images.githubusercontent.com/93339899/167810161-bbe5b992-9a19-4b6a-9b45-982584d2c3b8.png)
+<br>
+<br>
+
+![More options](https://user-images.githubusercontent.com/93339899/167810172-334204e5-9fb2-44e6-a91c-1ce0f1b31eb5.png)
+<br>
+<br>
+
+![Edit name](https://user-images.githubusercontent.com/93339899/167810311-a4399d92-9c1f-40e4-8167-84c447a25c5f.png)
+<br>
+<br>
+
+![Edit name popup](https://user-images.githubusercontent.com/93339899/167810321-c0b4c065-99ef-42f7-bfec-bd702297b97c.png)
+<br>
+<br>
+
+![Delete](https://user-images.githubusercontent.com/93339899/167810349-87104116-ead7-4c47-8652-24f6e09032bd.png)
+<br>
+<br>
+
+![Delete prompt](https://user-images.githubusercontent.com/93339899/167810361-37a3def4-3fe6-43ca-b514-ff223a0615e3.png)
+<br>
+<br>
+
+![Settings](https://user-images.githubusercontent.com/93339899/167810500-04a3e3e8-8b4a-4b93-b709-cedfa65cc533.png)
+<br>
+<br>
+
+![Change Email](https://user-images.githubusercontent.com/93339899/167813877-9d9006e8-bb0a-4f0a-88c0-b93ca5b93bcd.png)
+<br>
+<br>
+
+![Change password](https://user-images.githubusercontent.com/93339899/167813891-218abdf0-e55b-4448-b502-fd3a49988388.png)
+<br>
+<br>
+
+![Reset password](https://user-images.githubusercontent.com/93339899/167813909-a4b3f844-4ff6-41ba-8b09-56d8e16ec08a.png)
+<br>
+<br>
+
+![Change colour](https://user-images.githubusercontent.com/93339899/167813948-bd135039-cc33-4561-9650-d3d6dcf08d18.png)
+<br>
+<br>
