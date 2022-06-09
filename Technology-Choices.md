@@ -44,9 +44,7 @@
       * GraphQL is a query language. It provides a query in the form of a string that is sent to a server. The server interprets the query and then returns the result in the form of JSON format to the client.
     * Advantages:
       * GraphQL is faster, it is way faster than other communication APIs because it facilitates you to cut down your request query by choosing only the specific fields you want to query.
-      * No over-fetching and under-fetching problems, GraphQL solves this problem by fetching only the exact and specific data in a single request.
-      * GraphQL follows a hierarchical structure where relationships between objects are defined in a graphical structure.
-      * When we request GraphQL queries to the server, the server returns the response in a simple, secure, and predictable shape. So, it facilitates you to write a specific query according to your requirement. This makes GraphQL really easy to learn and use.
+      * When we request GraphQL queries to the server, the server returns the response in a simple, secure, and predictable shape. So, it facilitates you to write a specific query according to your requirement. 
       * Arbitrary functions back GraphQL fields on the servers. They do not dictate or provide any backing storage. Instead, GraphQL takes advantage of your existing code.
       * The latest version is not required, in GraphQL, the result set or returned data is very specific according to the client's query, so; it is very simple and easy for the server to generalize it. When we add new product features or additional fields to the server, they don't affect the existing clients. 
     * Disadvantages:
@@ -56,9 +54,9 @@
     * How it fits with the system:
 * REST:
     * Description:
-      * REST stands for Representational State Transfer. REST is designed for especially working with components such as files, objects, media components on a particular hardware device. Web service defined on principles of REST and can be defined as a RESTful web service. RESTful web service can use normal POST, DELETE, PUT, and HTTP verbs of GET for working with required components.
+      * REST stands for Representational State Transfer. REST is designed for especially working with components such as files, objects, and media components on a particular hardware device. Web service is defined on principles of REST and can be defined as a RESTful web service. RESTful web service can use normal POST, DELETE, PUT, and HTTP verbs of GET for working with required components.
     * Advantages:
-      * Due to scalability, the protocol stands out when compared to other APIs. The reason is due to the server and client separation.
+      * Due to scalability, the protocol stands out when compared to other APIs. The reason is due to the server and client separation. This links back to our functional requirement that the service layer needs to be loosely couped and works with the Service-Oriented in our architecture.
       * Because of its flexibility and portability. With REST essential data is covered in one request not ending at this but also easier to shift the data from one server to another one. It gives access to modifications to the database at any time.
       * The separation of server and client made it easy for the protocol to work on various development projects independently. It is adaptable to various working syntax and platforms and brings opportunities to work on various projects.
       * The high load can be managed with the help out of the HTTP proxy server & cache.
