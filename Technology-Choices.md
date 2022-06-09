@@ -57,7 +57,14 @@
 * REST:
     * Description:
     * Advantages:
+      * Due to scalability, the protocol stands out when compared to other APIs. The reason is due to the server and client separation.
+      * Because of its flexibility and portability. With REST essential data is covered in one request not ending at this but also easier to shift the data from one server to another one. It gives access to modifications to the database at any time.
+      * The separation of server and client made it easy for the protocol to work on various development projects independently. It is adaptable to various working syntax and platforms and brings opportunities to work on various projects.
+      * The high load can be managed with the help out of the HTTP proxy server & cache.
+      * Use standard HTTP procedure call-outs to retrieve data and requests.
     * Disadvantages:
+      * Lack of state: most web applications require stateful mechanisms. Suppose you purchase a website which has a mechanism to have a shopping cart. It is required to know the number of items in the shopping cart before the actual purchase is made. This burden of maintaining the state lies on the client, which makes the client application heavy and difficult to maintain.
+      * Last of security: REST doesn't impose security such as SOAP. That is the reason REST is appropriate for public URLs, but it is not good for confidential data passage between client and server. 
     * How it fits with the system:
 * SOAP:
     * Description:
