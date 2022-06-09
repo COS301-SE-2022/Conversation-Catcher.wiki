@@ -133,8 +133,12 @@ For this project we decided on a document based database for easy scalability of
     * Description:
         * Azure is a cloud computing service owned by Microsoft. It is a newer service but is fairly popular.
     * Advantages:
+        * Azure is secure, scalable and has high availability.
+        * Azure is a very cost effective hosting service.
     * Disadvantages:
+        * The main disadvantage of Azure is the platform specific knowledge required to use it effectively.
     * How it fits with the system:
+        * Azure was the first preference of our clients and it meets the scalability and availability quality requirements of our system while also providing good data security. The affordable cost is another contributing factor as to why we decided to use Azure for our hosting needs.
 * Amazon Web Services:
     * Description:
         * AWS is a subsidiary of Amazon. It is one of the oldest services in the cloud market with a large userbase.
