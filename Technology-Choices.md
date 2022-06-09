@@ -47,12 +47,10 @@
       * No over-fetching and under-fetching problems, GraphQL solves this problem by fetching only the exact and specific data in a single request.
       * GraphQL follows a hierarchical structure where relationships between objects are defined in a graphical structure.
       * When we request GraphQL queries to the server, the server returns the response in a simple, secure, and predictable shape. So, it facilitates you to write a specific query according to your requirement. This makes GraphQL really easy to learn and use.
-      * Code-sharing, we can share the GraphQL fields used in multiple queries at a higher component level for reuse. Allows you to get different data while keeping the same schema field.
-      * GraphQL is a strongly typed language where each level of a GraphQL query corresponds to a particular type, and each type describes a set of available fields. It provides descriptive error messages before executing a query.
       * Arbitrary functions back GraphQL fields on the servers. They do not dictate or provide any backing storage. Instead, GraphQL takes advantage of your existing code.
       * The latest version is not required, in GraphQL, the result set or returned data is very specific according to the client's query, so; it is very simple and easy for the server to generalize it. When we add new product features or additional fields to the server, they don't affect the existing clients. 
     * Disadvantages:
-      * GraphQL Rate Limiting - In REST API, you can simply specify that we allow only this amount of requests in one day", but in GraphQL, it is difficult to specify this type of statement.
+      * GraphQL Rate Limiting - In REST API, you can simply specify that we allow only this amount of requests in one day, but in GraphQL, it is difficult to specify this type of statement.
       * GraphQL Caching - In GraphQL, caching is very complex because each query can be different, even though it operates on the same entity. But most of the libraries built on top of GraphQL offer an efficient caching mechanism.
       * GraphQL Query Complexity - There must be a mechanism like maximum query depths, query complexity weighting, avoiding recursion, or persistent queries to stop inefficient requests from the client-side.
     * How it fits with the system:
