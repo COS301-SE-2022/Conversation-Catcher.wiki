@@ -131,16 +131,19 @@ For this project we decided on a document based database for easy scalability of
 ## Hosting
 * Azure:
     * Description:
+        * Azure is a cloud computing service owned by Microsoft. It is a newer service but is fairly popular.
     * Advantages:
     * Disadvantages:
     * How it fits with the system:
 * AWS:
     * Description:
+        * AWS is a subsidiary of Amazon. It is one of the oldest services in th cloud market with a large userbase.
     * Advantages:
     * Disadvantages:
     * How it fits with the system:
 * Google Cloud:
     * Description:
+        * Google Cloud Platform is a suite of cloud services that are run on the same infrastructure that Google uses for its other products.
     * Advantages:
     * Disadvantages:
     * How it fits with the system:
