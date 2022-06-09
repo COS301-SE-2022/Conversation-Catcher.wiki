@@ -26,26 +26,50 @@ The app allows users to record a conversation/meeting or upload a recording to t
 ## Home
 ![Home](https://user-images.githubusercontent.com/93339899/167809935-a2a85c4e-c364-43a0-8f6e-ff6fdcc3e70c.png)
 * This is the landing page that logged in users start at.
+* The top of the page has the most recently created pdf for easy access for the user and the user can interact with them in a similar way as to when they interact with pdfs on the view all page.
+* Under the recent pdfs there are two buttons:
+  * The top button that takes the user to the view all page where they have they can view the rest of their pdfs.
+  * The bottom button takes the user to the app's settings.
+* At the bottom of the page is the interface for making and uploading a recording that will be explained under the headings that follow.
+  * The left button is for making a recording in-app to upload and the right one is for uploading a recording from the device.
 
 ## Recording
 ![Recording](https://user-images.githubusercontent.com/93339899/167810011-262d249b-03db-493a-8b1a-2ade93ddaec0.png)
-* This is how a recording is made in-app.
+* This shows what it looks like when a recording is being made in-app.
+  * The icon becomes blue and a triangle from a grey microphone, this is how you know that it is recording.
 
 ## Stop Recording
 ![Stop Recording](https://user-images.githubusercontent.com/93339899/167810041-9006b903-64aa-4448-b400-61df729d7c6e.png)
-* This is how a recording made in-app is stopped.
+* When the blue triangle for recording is pressed the recording is stopped/paused.
+  * A popup comes up to choose the next action which when selected does the following:
+    * Convert audio: uploads the recording to be converted.
+    * Resume recording: which resumes the recording that is being made in-app
+    * Discard recording: This discards the recording being made and returns to the normal home screen.
 
 ## Upload Recording
 ![Upload recording](https://user-images.githubusercontent.com/93339899/167810069-0dbc0d48-3902-4927-a36e-472a5b483795.png)
-* This is how a recording is uploaded that was made in-app.
+* This is the right button of the recording buttons. This allows you to upload an existing recording from your phone.
+  * The user clicks on the file icon which will allow them to choose the file to upload from their device.
 
-## Upload Recording
+## Recording selected
 ![Upload recording file](https://user-images.githubusercontent.com/93339899/167810084-495fa915-f1e6-480c-b225-501b31cfd9b8.png)
-* This is how a recording is uploaded.
+* When a recording has been selected from the device, the recording's name of it is displayed and the user can now press the upload button to start the conversion.
 
 ## View All
 ![View All](https://user-images.githubusercontent.com/93339899/167810161-bbe5b992-9a19-4b6a-9b45-982584d2c3b8.png)
-
+* This page allows the user to view all their pdfs and interact with them. They can do all the following with them:
+  * Order the pdfs by date or name.
+    * In the bottom right corner.
+  * Search for an idea in the pdfs.
+    * Search bar on top of the page.
+  * View the pdf
+    * By clicking on the pdf
+  * Download - By pressing the cloud icon on the pdf they can download the pdf to their device.
+  * Move to only cloud - By pressing the file icon on the pdf they can remove the pdf from local storage so that it is only available online.
+  * When the three-circle button is in the middle of the bottom of the page is pressed the following options come up that allow you to select multiple pdfs 
+    * Rename - The user can select the pdf
+    * Delete - They can select multiple pdfs to delete.
+    * Share - They can select multiple pdfs to share.
 
 ## More options
 ![More options](https://user-images.githubusercontent.com/93339899/167810172-334204e5-9fb2-44e6-a91c-1ce0f1b31eb5.png)
