@@ -59,18 +59,15 @@
     * Description:
         * Nestjs is a progressive Node.js framework for building efficient, reliable and scalable server-side applications by making use of design patterns.
     * Advantages:
-        * Modular structure
-        * Dependency Injection?
-        * Simplifies testing
-        * Extensible solutions with low coupling
-        * Platform independent -> use nestjs across platforms
-        * Uses latest version of typescript
-        * Fast developement
+        * The modular structure of nestjs facilitates scalability which is one of our quality requirements. 
+        * Testing is simplified because nestjs supports features such as DI containers and modules.
+        * Nestjs also allows for the creation of extensible, loosely coupled units which will make implementing the service oriented architecture easier.
         * The team has worked with nestjs in the past.
     * Disadvantages:
-        * Lacks
+        * Does not have good support for machine learning.
     * How it fits with the system:
-        * The level of abstraction is too generic to efficiently implement microservices
+        * The Nestjs framework will help solve our core quality requirements.
+        * The level of abstraction of nestjs is too generic to efficiently implement microservices, but works better with service oriented architecture which fits our outlined architecture choices.
 * Python:
     * Description:
         * Python is an open source programming language that focusses on code readability. It provides access to frameworks like Django to make web development easier.
@@ -85,6 +82,7 @@
         * High memory consumption
         * Threading issues
     * How it fits with the system:
+    *
 * .NET: 
     * Description:
         * .NET is a free, cross-platform, open source developer platform for building many different types of applications.
