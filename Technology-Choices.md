@@ -66,9 +66,11 @@
         * Platform independent -> use nestjs across platforms
         * Uses latest version of typescript
         * Fast developement
+        * The team has worked with nestjs in the past.
     * Disadvantages:
-        * Do more research
+        * Lacks
     * How it fits with the system:
+        * The level of abstraction is too generic to efficiently implement microservices
 * Python:
     * Description:
         * Python is an open source programming language that focusses on code readability. It provides access to frameworks like Django to make web development easier.
@@ -85,9 +87,16 @@
     * How it fits with the system:
 * .NET: 
     * Description:
-        * 
+        * .NET is a free, cross-platform, open source developer platform for building many different types of applications.
     * Advantages:
+        * Mobile Friendly
+        * Works well with SOA
+        * Easy maintenance because of modular design which will help the team achieve the quality requirement of reliability.
+        * Has horizontal scalability
     * Disadvantages:
+        * Difficult to transition to dotnet
+        * Memory leaks
+        * Licensing cost
     * How it fits with the system:
 ## Database
 * MongoDB:
