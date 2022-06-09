@@ -135,12 +135,16 @@ For this project we decided on a document based database for easy scalability of
     * Advantages:
     * Disadvantages:
     * How it fits with the system:
-* AWS:
+* Amazon Web Services:
     * Description:
-        * AWS is a subsidiary of Amazon. It is one of the oldest services in th cloud market with a large userbase.
+        * AWS is a subsidiary of Amazon. It is one of the oldest services in the cloud market with a large userbase.
     * Advantages:
+        * AWS has a large number of services that can speed up development and allow for better maintainability.
+        * AWS provides scalability and security to the system without much setup.
     * Disadvantages:
+        * AWS is a fairly expensive service and their pricing strategy can be confusing.
     * How it fits with the system:
+        * Amazon Web Services is a mature hosting service that 
 * Google Cloud:
     * Description:
         * Google Cloud Platform is a suite of cloud services that are run on the same infrastructure that Google uses for its other products.
