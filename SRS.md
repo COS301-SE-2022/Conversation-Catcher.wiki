@@ -134,7 +134,7 @@ We assume that the speech that is given to convert to text we assume that the au
     * Database
 
 ## 3.6. Traceability Matrix
-![image](https://user-images.githubusercontent.com/93278847/168106346-8562adb8-a5b3-4c92-91a1-aec6bfe5adc2.png)
+![image](https://user-images.githubusercontent.com/93278847/172896941-93744a5f-9f30-4b89-8f5a-dc49c1d5f755.png)
 
 ## 3.7. Class Diagram
 
