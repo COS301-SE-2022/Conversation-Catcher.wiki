@@ -10,10 +10,10 @@ The app allows users to record a conversation/meeting or upload a recording to t
 ## Registration
 * If the user is already registered then they click on the link under the register button that will then take you to the login.
 * If the user is not already registered then they need to follow the following steps in order to register:
-> * The user enters their email address in the email field.
-> * The user enters their password for the app in the password field.
-> * Once the previous two steps are filled in click the register button to register for the app this will then take them to the app's home page.
-> > * If user didn't fill in the two field correctly or at all and error message is displayed.
+  * The user enters their email address in the email field.
+  * The user enters their password for the app in the password field.
+  * Once the previous two steps are filled in click the register button to register for the app this will then take them to the app's home page.
+    * If the user didn't fill in the two fields correctly or at all an error message is displayed.
 <br>
 
 ![Log in](https://user-images.githubusercontent.com/93339899/167809904-45b1f618-24cb-4e10-b609-8a662cef6dca.png)
