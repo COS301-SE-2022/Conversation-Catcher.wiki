@@ -119,15 +119,40 @@
 For this project we decided on a document based database for easy scalability of data since our system should be able to handle at least a hundred pdfs per user thus the following document based data bases have been considered:
 * MongoDB:
     * Description:
+        * MongoDB is an open-source document database developed on a horizontal scale out architectural type with a customizable data storage schema.
     * Advantages:
+        * MongoDB offers scalability through its horizontal scale out feature.
+        * MongoDB is a popular choice thus there is a lot of support and resources on how to use MongoDB more efficiently which will help us achieve reliability and availability. 
+        * MongoDB supports replication of data which will increase the reliability of our system.
     * Disadvantages:
+        * The data size is limited to 16MB per document
     * How it fits with the system:
-* PostgreSQL:
+        * The horizontal scale out feature of mongoDB fits with the client-server architecture that we are implementing as the server side of client-server can also grow horizontally as is required.
+        * Reliability is important for the system and MongoDB provides a reliable database through the use of replication.
+* SimpleDB:
     * Description:
+        * Amazon SimpleDB is a highly available [NoSQL](https://aws.amazon.com/nosql/) data store that offloads the work of database administration
     * Advantages:
+        * SimpleDB provides high availability of data by distributing geographically.
+        * SimpleDB is flexible and scalable and allows one to make changes easily to accommodate more, or less users.
     * Disadvantages:
+        * There is no service level agreement so there is no guarantee on reliability.
+        * Has a 10GB upper limit per domain which can restrict the scalability of our system.
     * How it fits with the system:
-* 
+        * SimpleDB helps achieve the quality requirements for availability
+        * However, there is no guarantee on reliability and since reliability is more important for this project SimpleDB is not the best fit.
+* CouchDB
+    * Description:
+        * CouchDB is an open-source database that uses various different formats and protocols to store, transfer and process its data.
+    * Advantages:
+        * CouchDB has fast indexing and retrieving which supports our quality requirement for usability by being more responsive to user requests.
+        * It is easy and fast to create a backup which will help us achieve reliability within our app.
+    * Disadvantages:
+        * CouchDB is not widely used, and its documentation is a bit lacking.
+        * The entire database is stored as a single file which will increases coupling and reduces the availability and flexibility of our app when it comes to database access.
+    * How it fits with the system:
+        * CouchDB fits with our system with regards to meeting the quality requirements useability and reliability.
+        * However, the lack of scalability and documentation in comparison to MongoDB made MongoDB the better choice overall.
 ## Hosting
 * Azure:
     * Description:
