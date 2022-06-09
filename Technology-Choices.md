@@ -115,7 +115,8 @@
         * .NET will benefit our system because of good support when implementing service oriented architecture through the use of web services along with increased scalability as discussed above.
         * The .NET framework provides a machine learning framework which is beneficial to our projects implementation.
         * However the memory problems that exist within the framework cemented our decision to use Nestjs.
-## Database
+## Document Database
+For this project we decided on a document based database for easy scalability of data since our system should be able to handle at least a hundred pdfs per user.
 * MongoDB:
     * Description:
     * Advantages:
