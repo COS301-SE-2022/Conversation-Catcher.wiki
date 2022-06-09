@@ -116,7 +116,7 @@
         * The .NET framework provides a machine learning framework which is beneficial to our projects implementation.
         * However the memory problems that exist within the framework cemented our decision to use Nestjs.
 ## Document Database
-For this project we decided on a document based database for easy scalability of data since our system should be able to handle at least a hundred pdfs per user.
+For this project we decided on a document based database for easy scalability of data since our system should be able to handle at least a hundred pdfs per user thus the following document based data bases have been considered:
 * MongoDB:
     * Description:
     * Advantages:
