@@ -23,66 +23,66 @@ The app allows users to record a conversation/meeting or upload a recording to t
     * If the user didn't fill in the two fields correctly or at all an error message is displayed.
     * If the login fails because they are not registered an appropriate message is displayed.
 
+## Home
 ![Home](https://user-images.githubusercontent.com/93339899/167809935-a2a85c4e-c364-43a0-8f6e-ff6fdcc3e70c.png)
-<br>
-<br>
+* This is the landing page that logged in users start at.
 
+## Recording
 ![Recording](https://user-images.githubusercontent.com/93339899/167810011-262d249b-03db-493a-8b1a-2ade93ddaec0.png)
-<br>
-<br>
+* This is how a recording is made in-app.
 
+## Stop Recording
 ![Stop Recording](https://user-images.githubusercontent.com/93339899/167810041-9006b903-64aa-4448-b400-61df729d7c6e.png)
-<br>
-<br>
+* This is how a recording made in-app is stopped.
 
+## Upload Recording
 ![Upload recording](https://user-images.githubusercontent.com/93339899/167810069-0dbc0d48-3902-4927-a36e-472a5b483795.png)
-<br>
-<br>
+* This is how a recording is uploaded that was made in-app.
 
+## Upload Recording
 ![Upload recording file](https://user-images.githubusercontent.com/93339899/167810084-495fa915-f1e6-480c-b225-501b31cfd9b8.png)
-<br>
-<br>
+* This is how a recording is uploaded.
 
+## View All
 ![View All](https://user-images.githubusercontent.com/93339899/167810161-bbe5b992-9a19-4b6a-9b45-982584d2c3b8.png)
-<br>
-<br>
 
+
+## More options
 ![More options](https://user-images.githubusercontent.com/93339899/167810172-334204e5-9fb2-44e6-a91c-1ce0f1b31eb5.png)
-<br>
-<br>
 
+
+## Edit Name
 ![Edit name](https://user-images.githubusercontent.com/93339899/167810311-a4399d92-9c1f-40e4-8167-84c447a25c5f.png)
-<br>
-<br>
 
+
+## Edit Name Popup
 ![Edit name popup](https://user-images.githubusercontent.com/93339899/167810321-c0b4c065-99ef-42f7-bfec-bd702297b97c.png)
-<br>
-<br>
 
+
+## Delete
 ![Delete](https://user-images.githubusercontent.com/93339899/167810349-87104116-ead7-4c47-8652-24f6e09032bd.png)
-<br>
-<br>
 
+
+## Delete
 ![Delete prompt](https://user-images.githubusercontent.com/93339899/167810361-37a3def4-3fe6-43ca-b514-ff223a0615e3.png)
-<br>
-<br>
 
+
+## Settings
 ![Settings](https://user-images.githubusercontent.com/93339899/167810500-04a3e3e8-8b4a-4b93-b709-cedfa65cc533.png)
-<br>
-<br>
 
+
+## Change email
 ![Change Email](https://user-images.githubusercontent.com/93339899/167813877-9d9006e8-bb0a-4f0a-88c0-b93ca5b93bcd.png)
-<br>
-<br>
 
+
+## Change password
 ![Change password](https://user-images.githubusercontent.com/93339899/167813891-218abdf0-e55b-4448-b502-fd3a49988388.png)
-<br>
-<br>
 
+
+## Reset password
 ![Reset password](https://user-images.githubusercontent.com/93339899/167813909-a4b3f844-4ff6-41ba-8b09-56d8e16ec08a.png)
-<br>
-<br>
 
+
+## Change colour
 ![Change colour](https://user-images.githubusercontent.com/93339899/167813948-bd135039-cc33-4561-9650-d3d6dcf08d18.png)
-<br>
-<br>
+
