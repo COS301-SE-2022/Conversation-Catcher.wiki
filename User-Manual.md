@@ -66,10 +66,10 @@ The app allows users to record a conversation/meeting or upload a recording to t
     * By clicking on the pdf
   * Download - By pressing the cloud icon on the pdf they can download the pdf to their device.
   * Move to only cloud - By pressing the file icon on the pdf they can remove the pdf from local storage so that it is only available online.
-  * When the three-circle button is in the middle of the bottom of the page is pressed the following options come up that allow you to select multiple pdfs 
-    * Rename - The user can select the pdf
-    * Delete - They can select multiple pdfs to delete.
-    * Share - They can select multiple pdfs to share.
+  * When the three-circle button is in the middle of the bottom of the page (seen in more options image) is pressed the following options come up that allows you to select multiple pdfs 
+    * Rename - The user can select the pdf (edit name image and edit name popup image)
+    * Delete - They can select multiple pdfs to delete (delete image and delete prompt image)
+    * Share - They can select multiple pdfs to share (similar to delete)
 
 ## More options
 ![More options](https://user-images.githubusercontent.com/93339899/167810172-334204e5-9fb2-44e6-a91c-1ce0f1b31eb5.png)
@@ -87,26 +87,34 @@ The app allows users to record a conversation/meeting or upload a recording to t
 ![Delete](https://user-images.githubusercontent.com/93339899/167810349-87104116-ead7-4c47-8652-24f6e09032bd.png)
 
 
-## Delete
+## Delete Prompt
 ![Delete prompt](https://user-images.githubusercontent.com/93339899/167810361-37a3def4-3fe6-43ca-b514-ff223a0615e3.png)
 
 
 ## Settings
 ![Settings](https://user-images.githubusercontent.com/93339899/167810500-04a3e3e8-8b4a-4b93-b709-cedfa65cc533.png)
-
+* This is the settings page for the app which has the following options:
+  * Change email
+  * Change password
+  * Change colour
+  * Log out
 
 ## Change email
 ![Change Email](https://user-images.githubusercontent.com/93339899/167813877-9d9006e8-bb0a-4f0a-88c0-b93ca5b93bcd.png)
-
+* The first field is the new email to change your account's email to.
+* The second field is for verifying the email where the new email is repeated.
+* Once the two fields are filled in click the change email button to change the email this will then take the user to the settings page.
 
 ## Change password
 ![Change password](https://user-images.githubusercontent.com/93339899/167813891-218abdf0-e55b-4448-b502-fd3a49988388.png)
-
+* The first field is the new password to change your account's password to.
+* The second field is for verifying the password where the new password is repeated.
+* Once the two fields are filled in click the change password button to change the password this will then take the user to the settings page.
 
 ## Reset password
 ![Reset password](https://user-images.githubusercontent.com/93339899/167813909-a4b3f844-4ff6-41ba-8b09-56d8e16ec08a.png)
-
+* The page has a reset password button which sends an email to the user's email to reset the password.
 
 ## Change colour
 ![Change colour](https://user-images.githubusercontent.com/93339899/167813948-bd135039-cc33-4561-9650-d3d6dcf08d18.png)
-
+* This page allows users to choose the colour to change to the colour of the app.
