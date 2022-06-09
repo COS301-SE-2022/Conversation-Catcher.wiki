@@ -150,6 +150,8 @@ For this project we decided on a document based database for easy scalability of
         * Google Cloud Platform is a suite of cloud services that are run on the same infrastructure that Google uses for its other products.
     * Advantages:
         * Google Cloud is a leader in providing machine learning and AI services, and so integrates with the goal of the project well.
-        * 
+        * It has an edge over its competitors in the container field, as Google has developed the Kubernetes framework that is now widely used across the industry.
     * Disadvantages:
+        * Google Cloud lacks the number of data centers that its competitors have, which may result in geographical constraints for its users.
     * How it fits with the system:
+        * Google Cloud is one of the newer hosting platforms, however,
