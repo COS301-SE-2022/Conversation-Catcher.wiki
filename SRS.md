@@ -80,7 +80,7 @@ We assume that the speech that is given to convert to text we assume that the au
         * It should use intuitive gestures e.g. Scrolling.
     * The UI must be accessible for users that have disabilities.
         * The buttons should be large with clear borders to assist those with bad vision.
-        * The metadata in components should be useable by screen readers to assist those without sight.
+        * The metadata in components should be usable by screen readers to assist those without sight.
     * The UI should be responsive.
         * The UI transitions should not have any delay greater than 200ms.
 * Reliability:
@@ -94,8 +94,8 @@ We assume that the speech that is given to convert to text we assume that the au
         * The client should get a response that corresponds to the request.
 * Scalability:
     * The system should be able to handle 100 concurrent user requests.
-        * The database needs to handle at minimum 100 documents per user.
-            * Document based database is scalable.
+        * The database needs to handle at least 100 documents per user.
+            * Document based databases are scalable.
         * Each service should be able to handle 10 concurrent user requests.
             * Multiprocessing.
             * Queues.
