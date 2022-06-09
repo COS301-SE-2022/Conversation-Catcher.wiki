@@ -154,4 +154,4 @@ For this project we decided on a document based database for easy scalability of
     * Disadvantages:
         * Google Cloud lacks the number of data centers that its competitors have, which may result in geographical constraints for its users.
     * How it fits with the system:
-        * Google Cloud is one of the newer hosting platforms, however,
+        * Google Cloud is one of the newer hosting platforms, however, it has various advantages that are relevant to our project. The smaller number of data centers may cause availability issues and this service was ranked third in preference by our clients so we decided against using it.
