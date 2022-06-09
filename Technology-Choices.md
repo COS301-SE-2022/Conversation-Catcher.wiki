@@ -56,6 +56,7 @@
     * How it fits with the system:
 * REST:
     * Description:
+      * REST stands for Representational State Transfer. REST is designed for especially working with components such as files, objects, media components on a particular hardware device. Web service defined on principles of REST and can be defined as a RESTful web service. RESTful web service can use normal POST, DELETE, PUT, and HTTP verbs of GET for working with required components.
     * Advantages:
       * Due to scalability, the protocol stands out when compared to other APIs. The reason is due to the server and client separation.
       * Because of its flexibility and portability. With REST essential data is covered in one request not ending at this but also easier to shift the data from one server to another one. It gives access to modifications to the database at any time.
