@@ -41,7 +41,16 @@
 ## Api
 * GraphQL:
     * Description:
+      * GraphQL is a query language. It provides a query in the form of a string that is sent to a server. The server interprets the query and then returns the result in the form of JSON format to the client.
     * Advantages:
+      * GraphQL is faster, it is way faster than other communication APIs because it facilitates you to cut down your request query by choosing only the specific fields you want to query.
+      * No over-fetching and under-fetching problems, GraphQL solves this problem by fetching only the exact and specific data in a single request.
+      * GraphQL follows a hierarchical structure where relationships between objects are defined in a graphical structure. Here, every object type represents a component, and every relationship field from an object type to another object type represents a component wrapping another component.
+      * When we request GraphQL queries to the server, the server returns the response in a simple, secure, and predictable shape. So, it facilitates you to write a specific query according to your requirement. This makes GraphQL really easy to learn and use.
+      * Code-sharing, we can share the GraphQL fields used in multiple queries at a higher component level for reuse. This feature is referred to as fragments and allows you to get different data while keeping the same schema field.
+      * GraphQL is a strongly typed language where each level of a GraphQL query corresponds to a particular type, and each type describes a set of available fields. So, it is similar to SQL and provides descriptive error messages before executing a query.
+      * Arbitrary functions back GraphQL fields on the servers. They do not dictate or provide any backing storage. Instead, GraphQL takes advantage of your existing code.
+      * The latest version is not required, in GraphQL, the result set or returned data is very specific according to the client's query, so; it is very simple and easy for the server to generalize it. When we add new product features or additional fields to the server, they don't affect the existing clients. You can use the older server without any worry because server fields can be deprecated but continue to function. This compatible process doesn't require the need for an incrementing version number. You can see that Facebook is using the same version of GraphQL API in their applications.
     * Disadvantages:
     * How it fits with the system:
 * REST:
