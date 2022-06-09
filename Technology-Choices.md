@@ -124,14 +124,15 @@ For this project we decided on a document based database for easy scalability of
         * MongoDB offers scalability through its horizontal scale out feature.
         * MongoDB is a popular choice thus there is a lot of support and resources on how to use MongoDB more efficiently which will help us achieve reliability and availability. 
         * MongoDB supports replication of data which will increase the reliability of our system.
+        * MongoDB has a high memory usage which can effect the performance of our system.
     * Disadvantages:
         * The data size is limited to 16MB per document
     * How it fits with the system:
-        * The horizontal scale out feature of mongoDB fits with the client-server architecture that we are implementing as the server side of client-server can also grow horizontally as is required.
+        * The horizontal scale out feature of mongoDB fits with the client-server architecture that we are implementing as the server side of client-server can also grow horizontally as is required which makes the higher memory usage less of a problem.
         * Reliability is important for the system and MongoDB provides a reliable database through the use of replication.
 * SimpleDB:
     * Description:
-        * Amazon SimpleDB is a highly available [NoSQL](https://aws.amazon.com/nosql/) data store that offloads the work of database administration
+        * Amazon SimpleDB is a highly available NoSQL data store that offloads the work of database administration
     * Advantages:
         * SimpleDB provides high availability of data by distributing geographically.
         * SimpleDB is flexible and scalable and allows one to make changes easily to accommodate more, or less users.
