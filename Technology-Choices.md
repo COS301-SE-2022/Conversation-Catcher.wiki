@@ -144,7 +144,7 @@ For this project we decided on a document based database for easy scalability of
     * Disadvantages:
         * AWS is a fairly expensive service and their pricing strategy can be confusing.
     * How it fits with the system:
-        * Amazon Web Services is a mature hosting service that 
+        * Amazon Web Services is a mature hosting service that has a lot of utility. It was the second choice preference of the clients. The cost, however, is an issue and so we decided against using it.
 * Google Cloud:
     * Description:
         * Google Cloud Platform is a suite of cloud services that are run on the same infrastructure that Google uses for its other products.
