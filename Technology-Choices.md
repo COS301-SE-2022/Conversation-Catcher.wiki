@@ -78,40 +78,43 @@
         * The modular structure of nestjs facilitates scalability which is one of our quality requirements. 
         * Testing is simplified because nestjs supports features such as DI containers and modules.
         * Nestjs also allows for the creation of extensible, loosely coupled units which will make implementing the service oriented architecture easier.
-        * The team has worked with nestjs in the past.
     * Disadvantages:
-        * Does not have good support for machine learning.
+        * Nestjs on its own does not have good support for machine learning which is a big part of our project.
+        * The level of abstraction is too generic for certain modules which make it hard to debug if something goes wrong.
     * How it fits with the system:
-        * The Nestjs framework will help solve our core quality requirements.
-        * The level of abstraction of nestjs is too generic to efficiently implement microservices, but works better with service oriented architecture which fits our outlined architecture choices.
+        * The Nestjs framework will help solve our core quality requirement for scalability as mentioned above.
+        * Although nestjs has a high level of abstraction, the implementation of service oriented architecture does not suffer as much as microservices which fits our outlined architecture choices of using service oriented architecture.
+        * TensorFlow.js is a Node.js package that can be integrated with Nestjs to support our projects machine learning needs.
 * Python:
     * Description:
-        * Python is an open source programming language that focusses on code readability. It provides access to frameworks like Django to make web development easier.
+        * Python is an open source programming language that focusses on code readability. 
     * Advantages:
-        * Easy to learn (Readable)
+        * It is a popular programming language with ample support.
         * Good support for Artificial Intelligence which makes the implementation of ML units easier when compared to other languages
-        * Flexible
+        * Provides access to frameworks like Django to make web development easier.
 
     * Disadvantages:
-        * Slow at runtime
-        * Not great for mobile application development
-        * High memory consumption
-        * Threading issues
+        * Python is slow at runtime which will affect our quality requirement for useability.
+        * Python does not have good mobile support and the main interface of our application is for mobile.
+        * Python has problems with multi-threading which is bad for our quality requirement of scalability.
     * How it fits with the system:
-    *
+       * The use of Python makes the creation of machine language modules easier.
+       * However Python does not have the same support for implementing service oriented architecture in comparison to the .NET and Nestjs frameworks.
 * .NET: 
     * Description:
         * .NET is a free, cross-platform, open source developer platform for building many different types of applications.
     * Advantages:
-        * Mobile Friendly
-        * Works well with SOA
-        * Easy maintenance because of modular design which will help the team achieve the quality requirement of reliability.
-        * Has horizontal scalability
+        * .NET is a modular, cross-platform framework with good support for mobile.
+        * .NET also pairs well with service oriented architecture which will assist us in implementing our architecture.
+        * The .NET framework allows for easy maintenance and scalability because of modular design.
+        * The .NET framework can be expanded horizontally which benefits from our client-server architecture and increases the scalability of our app.
     * Disadvantages:
-        * Difficult to transition to dotnet
-        * Memory leaks
-        * Licensing cost
+        * Memory leaks are possible in the .NET framework which can negatively effect the usability and reliability of our app.
+        * The .NET framework involves vendor lock-in which means that future development will only be dependent on Microsoft.
     * How it fits with the system:
+        * .NET will benefit our system because of good support when implementing service oriented architecture through the use of web services along with increased scalability as discussed above.
+        * The .NET framework provides a machine learning framework which is beneficial to our projects implementation.
+        * However the memory problems that exist within the framework cemented our decision to use Nestjs.
 ## Database
 * MongoDB:
     * Description:
