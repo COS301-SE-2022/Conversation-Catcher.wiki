@@ -170,7 +170,10 @@ For this project we decided on a document based database for easy scalability of
     * Disadvantages:
         * The main disadvantage of Azure is the platform specific knowledge required to use it effectively.
     * How it fits with the system:
-        * Azure was the first preference of our clients and it meets the scalability and availability quality requirements of our system while also providing good data security. The affordable cost is another contributing factor as to why we decided to use Azure for our hosting needs.
+        * Azure was the first preference of our clients.
+        * It meets the scalability and availability quality requirements of our system.
+        * It also provides good data security.
+        * The affordable cost is another contributing factor as to why we decided to use Azure for our hosting needs.
 * Amazon Web Services:
     * Description:
         * AWS is a subsidiary of Amazon. It is one of the oldest services in the cloud market with a large userbase.
@@ -180,7 +183,9 @@ For this project we decided on a document based database for easy scalability of
     * Disadvantages:
         * AWS is a fairly expensive service and their pricing strategy can be confusing.
     * How it fits with the system:
-        * Amazon Web Services is a mature hosting service that has a lot of utility. It was the second choice preference of the clients. The cost, however, is an issue and so we decided against using it.
+        * Amazon Web Services is a mature hosting service that has a lot of utility.
+        * It was the second choice preference of the clients.
+        * The cost, however, is an issue and so we decided against using it.
 * Google Cloud:
     * Description:
         * Google Cloud Platform is a suite of cloud services that are run on the same infrastructure that Google uses for its other products.
@@ -190,4 +195,6 @@ For this project we decided on a document based database for easy scalability of
     * Disadvantages:
         * Google Cloud lacks the number of data centers that its competitors have, which may result in geographical constraints for its users.
     * How it fits with the system:
-        * Google Cloud is one of the newer hosting platforms, however, it has various advantages that are relevant to our project. The smaller number of data centers may cause availability issues and this service was ranked third in preference by our clients so we decided against using it.
+        * Google Cloud is one of the newer hosting platforms, however, it has various advantages that are relevant to our project.
+        * The smaller number of data centers may cause availability issues
+        * This service was ranked third in preference by our clients so we decided against using it.
