@@ -67,9 +67,15 @@
     * How it fits with the system:
 * SOAP:
     * Description:
+        * The Simple Object Access Protocol is a messaging protocol. It allows distributed objects to communicate with each other.
     * Advantages:
+        * This protocol is very secure, and is used in many payment systems.
+        * SOAP has built in error handling, making it a more reliable and maintainable protocol.
     * Disadvantages:
+        * SOAP is very difficult to implement into a system, so it does not scale well.
+        * SOAP lacks support for most data formats, but this project will be using many different file and data types. 
     * How it fits with the system:
+        * The advantages of SOAP do not add anything to the system that other API systems do not, whereas its disadvantages are difficult to overcome for this system.
 ## Backend
 * NestJS: 
     * Description:
