@@ -5,7 +5,6 @@
 * Use narwhale(nx) when creating new components or libraries.
 * Pull Requests should only be merged if another team member has reviewed it.
 * Use comments to explain bits of code where the meaning can not be easily inferred.
-* Implement unit tests for every function.
 * When creating an entity for the api, the filename should end with .entity.ts
 ## High level overview of folder structure
 ```
