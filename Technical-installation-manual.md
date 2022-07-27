@@ -9,7 +9,8 @@ The technical installation manual should detail all the information to clone you
 ***
 
 # Introduction
-a paragraph on how the system works and what needs installation. For example, if your system has a front and back end, you need to mention the various aspects that need to be installed before the detailed explanation/guide.
+a paragraph on how the system works and what needs installation. For example, if your system has a front and back end, you need to mention the various aspects that need to be installed before the detailed explanation/guide.<br>
+We don't have a way to download a contained executable for our project. At this point we use an emulator to run the project. We use the andriod studio emulator.
 
 # Prerequisites
 any necessary software or packages that are needed for your system to work. You should list the requirements first. Thereafter, specify a resource or provide instructions on how to install the prerequisites.
