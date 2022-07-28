@@ -1,11 +1,12 @@
 ## Frontend
 * React Native:
     * Description:
-        * React Native is mobile development JavaScript framework designed with efficiency as a major concern. It is based on the React framework.
+        * React Native is mobile development JavaScript framework designed with efficiency as a major concern. It is based on the React framework. Redux is a state management library that is often paired with React Native.
     * Advantages:
         * React Native is designed to use native components from IOS and Android, making it more responsive and usable.
         * React Native allows for modular code design, allowing it to work well as the view component of the MVC design pattern and be scalable.
         * Reliability is integrated within React Native's design, allowing for better control over how the system performs.
+        * Redux integrates well with API requests and allows for asynchronous programming to be used effectively.
     * Disadvantages:
         * Due to React Native being a newer framework, based on JavaScript and is open source, security can be difficult to implement.
         * React Native does not handle large or complex computations well, due to it being based on JavaScript. This may cause performance bottlenecks.
@@ -14,6 +15,7 @@
         * Development is quick compared to other frameworks, meaning it integrates well with the Agile approach that we are following. 
         * It covers the usability, scalability and reliability quality requirements of our system.
         * This framework can fit well as the View component in the model View Controller design pattern.
+        * Redux allows for simple, reliable data handling in the client such that the Redux slices help form the remaining parts of the MVC architectural pattern on the client's side.
         * The disadvantages of this framework are not relevant to this system as security is not a quality requirement and most complex computation will occur on the server.
 * Vue Native:
     * Description:
