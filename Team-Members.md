@@ -1,5 +1,5 @@
 # Team photo
-
+![image](https://user-images.githubusercontent.com/93422607/185976464-d2ebfeff-12bd-4415-b5f6-7171773afce1.png)
 ***
 
 # Rina Rene du Toit - u20450533 (Team Lead)
