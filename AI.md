@@ -62,3 +62,9 @@ The final scores are then obtained by application of a softmax layer
 Each encoder hidden state is then multiplied by its scores/weights
 All weighted encoder hidden states are then added together to form the context vector (dark green)
 The input to the next decoder step is the concatenation between the generated word from the previous decoder time step (pink) and context vector from the current time step.
+
+# Speech to text AI
+
+# Punctuation AI
+
+# Abstractive summarisation AI
