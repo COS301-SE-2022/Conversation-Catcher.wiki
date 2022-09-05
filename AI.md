@@ -1,4 +1,4 @@
-# Name Generation AI
+# Name Generation
 ## Model Architecture
 ### Sequence2Sequence
 The concept of sequence-to-sequence (seq2seq) modeling was first introduced by Sutskever et al. in 2014. [4] In its basic functionality, a Seq2Seq model takes a sequence of objects (words, letters, time series, etc) and outputs another sequence of objects. The ‘black box’ in between is a complex structure of numerous Recurrent Neural Networks (RNNs) that first transfers an input string (in the case of seq2seq for text transformation) of varying length into a fixed length vector representation, which is then used to generate an output string.
@@ -63,8 +63,8 @@ Each encoder hidden state is then multiplied by its scores/weights
 All weighted encoder hidden states are then added together to form the context vector (dark green)
 The input to the next decoder step is the concatenation between the generated word from the previous decoder time step (pink) and context vector from the current time step.
 
-# Speech to text AI
+# Speech to text
 
-# Punctuation AI
+# Punctuation
 
-# Abstractive summarisation AI
+# Abstractive summarisation
