@@ -49,7 +49,7 @@ Training makes use of early stopping. It stops training once the validation loss
 As can be seen in the graph, the validation loss (blue line) increased at epoch 16, stopping the training of the model.
 
 # Speech to text
-As we are also using Azure for hosting, we decided to use Azure's speech-to-text services. It is also very reliable.
+As we are also using Azure for hosting, we decided to use Azure's speech-to-text services. It is also very reliable and includes punctuation.
 
 # Abstractive summarisation
 We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder. 
