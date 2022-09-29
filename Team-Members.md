@@ -12,7 +12,7 @@ I am a final year BSc Computer Science student. I am interested in Artificial In
 ## Roles during the mini project
 Project manager and API engineer for team Cobol that worked on the Company Explore Feature.
 ## Roles during the capstone project
-Team lead for Capstone project. For Sprint 1, I will work on documentation and work as an API engineer.
+Team lead for Capstone project. I was the project manager as well as an API, service and repository engineer and a tester. I worked on the documentation for the project.
 ***
 
 # James Butler - u20437863
