@@ -1,22 +1,11 @@
 # Name Generation
+This is an abstractive summarisation model, which means that new words are generated to represent ideas from the input text instead of extracting existing words from the text.
 ## Model Architecture
 ### Sequence2Sequence
-The concept of sequence-to-sequence (seq2seq) modeling was first introduced by Sutskever et al. in 2014. [4] In its basic functionality, a Seq2Seq model takes a sequence of objects (words, letters, time series, etc) and outputs another sequence of objects. The ‘black box’ in between is a complex structure of numerous Recurrent Neural Networks (RNNs) that first transfers an input string (in the case of seq2seq for text transformation) of varying length into a fixed length vector representation, which is then used to generate an output string.
+A Seq2Seq model takes a sequence of objects (words, letters, time series, etc) and outputs another sequence of objects. The ‘black box’ in between is a complex structure of numerous Recurrent Neural Networks (RNNs) that first transfers an input string of varying length into a fixed length vector representation, which is then used to generate an output string. The two major components of the Seq2Seq model is the encoder and the decoder.
 
-Figure 1: Basic Seq2Seq Model – Image Source: https://towardsdatascience.com/day-1-2-attention-seq2seq-models-65df3f49e263
-Figure 1: Basic Seq2Seq Model – Image Source: https://towardsdatascience.com/day-1-2-attention-seq2seq-models-65df3f49e263
+![blackbox](https://user-images.githubusercontent.com/93339899/192980428-5e3521b2-6314-4b89-96d4-53f59abbf677.png)
 
-There are several flavours of seq2seq models, and, depending on the type of problem, the right sub type has to be selected. In this case of text summarisation, the most appropriate application is a ‘many to many’ model where both the input and output consist of several (many) words.
-
-Figure 2:Different Seq2Seq Model Types – Image Source: http://karpathy.github.io/2015/05/21/rnn-effectiveness
-Figure 2:Different Seq2Seq Model Types – Image Source: http://karpathy.github.io/2015/05/21/rnn-effectiveness
-
-Examples:
-
-One to one: image classification
-One to many: image captioning
-Many to one: text classification
-Many to many: text translation, text summarisation
 ### Encoder-Decoder
 Now, the contents of the ‘black box’ in the diagram above can be examined. Sequence to sequence models rely on what is called an encoder-decoder architecture – a combination of layered RNNs that are arranged in way that allows them to perform the tasks of encoding a word sequence and then passing that encoded sequence to a decoder network to produce an output [15][16]. The input sequence is first tokenised (transformed from a collection of words into a collection of integers that represent each word) and then fed word-for-word into the encoder. The encoder transforms the sequence into a new, abstracted state, which then, after being passed to the decoder, becomes the basis of producing an output sequence (e.g. a translated version of the same text, or, in this case a summarised version of the same text).
 
@@ -64,7 +53,10 @@ All weighted encoder hidden states are then added together to form the context v
 The input to the next decoder step is the concatenation between the generated word from the previous decoder time step (pink) and context vector from the current time step.
 
 # Speech to text
-
-# Punctuation
+As we are also using Azure for hosting, we decided to use Azure's speech-to-text services.
 
 # Abstractive summarisation
+We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder.
+
+# Semantic search
+We are using the pre-trained module 'all-MiniLM-L6-v2'. This works by embedding all of the entries in the corpus into a vector space. At search time, the query is embedded into the same vector space and the closest embeddings from the corpus are found.
