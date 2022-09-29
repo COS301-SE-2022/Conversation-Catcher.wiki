@@ -39,12 +39,20 @@ The following is how the training data was cleaned:
 * Removing 's
 * Only selecting the entries within a certain length threshold according to the graph below
 <img width="649" alt="Graphs" src="https://user-images.githubusercontent.com/93339899/193152582-7d24e8f3-fa40-4308-b8a6-91fc757f627f.png">
+* A rare word threshold was chosen such that around 60% of words are removed: 5 for summaries, 7 for headlines
+
+### The training process
+Training makes use of early stopping. It stops training once the validation loss increases. The validation loss is calculated from a sum of the errors for each example in the validation set. The validation loss is measured after each epoch.
+
+![epoch loss](https://user-images.githubusercontent.com/93339899/193154397-d2ca014a-4b04-4de1-a779-6f175199a039.png)
+
+As can be seen in the graph, the validation loss (blue line) increased at epoch 16, stopping the training of the model.
 
 # Speech to text
-As we are also using Azure for hosting, we decided to use Azure's speech-to-text services.
+As we are also using Azure for hosting, we decided to use Azure's speech-to-text services. It is also very reliable.
 
 # Abstractive summarisation
-We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder.
+We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder. 
 
 # Semantic search
 We are using the pre-trained module 'all-MiniLM-L6-v2'. This seq2seq model works by embedding all of the entries in the corpus into a vector space. At search time, the query is embedded into the same vector space and the closest embeddings from the corpus are found.
