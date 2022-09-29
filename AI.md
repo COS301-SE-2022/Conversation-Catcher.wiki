@@ -55,4 +55,4 @@ As we are also using Azure for hosting, we decided to use Azure's speech-to-text
 We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder. 
 
 # Semantic search
-We are using the pre-trained module 'all-MiniLM-L6-v2'. This seq2seq model works by embedding all of the entries in the corpus into a vector space. At search time, the query is embedded into the same vector space and the closest embeddings from the corpus are found.
+We are using the pre-trained module 'all-MiniLM-L6-v2'. This BERT-based model works by embedding all of the entries in the corpus into a vector space. At search time, the query is embedded into the same vector space and the closest embeddings from the corpus are found.
