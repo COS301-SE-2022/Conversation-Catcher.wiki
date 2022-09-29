@@ -35,7 +35,7 @@ The following is how the training data was cleaned:
 * Contraction mapping
 * Removing text inside parenthesis
 * Removing digits (replaced by hashes in gigaword)
-* Removing unknown names
+* Removing unknown words such as names
 * Removing words with only one character
 * Removing 's
 * Only selecting the entries within a certain length threshold according to the graph below
