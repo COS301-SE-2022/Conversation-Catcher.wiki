@@ -53,7 +53,7 @@ As can be seen in the graph, the validation loss (blue line) increased at epoch 
 As we are also using Azure for hosting, we decided to use Azure's speech-to-text services. It is also very reliable and includes punctuation.
 
 # Abstractive summarisation
-We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder. In order to ensure that the summary is a reasonable length, we set the maximum length of the summary to be half of the length of the input text and the minimum length of the summary as a fifth of the input text.
+We are using the pre-trained module 'bart-large-cnn'. It is an encoder-decoder seq2seq model with a bidirectional encoder and an autoregressive decoder. In order to ensure that the summary is a reasonable length, we set the maximum length of the summary to be half of the length of the input text and the minimum length of the summary as a tenth of the input text.
 
 # Semantic search
 We are using the pre-trained module 'all-MiniLM-L6-v2'. This seq2seq model works by embedding all of the entries in the corpus into a vector space. At search time, the query is embedded into the same vector space and the closest embeddings from the corpus are found.
