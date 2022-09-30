@@ -136,7 +136,25 @@ We assume that the speech that is given to convert to text we assume that the au
 ## 3.6. Traceability Matrix
 ![image](https://user-images.githubusercontent.com/93278847/172897827-d5ed7bff-c5b8-4b62-a1c5-6bccdc56d74a.png)
 
-## 3.7. Class Diagram
-
-
-# 4. Appendices
+## 3.7. Architectural requirements and design documentation
+### Overview of architecture
+![image](https://user-images.githubusercontent.com/93278847/193304813-36cc4f4b-c67e-4f35-ac1e-21458415a0c4.png)
+### Model View Controller
+* MVC is used for the frontend design to increase the usability and responsiveness of our app.
+* Easily expandable because units are loosely coupled which increases scalability.
+* It supports the use of test driven development because tests for different units can be developed independently from one another.
+* There is a separation of concerns that makes the code more maintainable.
+* The use of MVC increases usability by allowing for multiple views which support a more dynamic UI. This allows the system to be more responsive to user input.
+### Service Oriented
+* It increases reliability because services can be tested and implemented as separate units.
+* It increases scalability because independent services can change their throughput dynamically.
+* The Service Oriented Architecture allows for loose coupling between services as required by our clients.
+* Allows for easy maintenance.
+* Availability is increased because if one service is down it wont affect any other services.
+* Allows for increased autonomy because service consumers do not need to know the inner workings of a service to use the service.
+### Client-Server
+* Increases scalability because the server size can be easily expanded as it is necessary.
+* Increases availability because the server can be run on the cloud and accessed remotely from multiple platforms.
+* Increases reliability because taking and restoring backups are easy.
+## 3.8. Deployment Model
+![image](https://user-images.githubusercontent.com/93278847/193305116-7505f561-9caa-446a-adaa-6ff1e658b064.png)
