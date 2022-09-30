@@ -1,20 +1,44 @@
 # Introduction
-Our project is developed for android and IOS, but we have focused on android thus far. We don't have a way to download a contained executable for our project. At this point we use an emulator to run the project. We use the android studio emulator. Our project is a react native project and using android studio you can run the app. We use a yarn.lock file.
+Our project is developed for android and IOS and hence there is potential for cross platform development
+
 
 # Prerequisites
-Any computer that can run android studio will be able to run the emulator for our app.
+Any computer that can run android studio will be able to run the emulator for our app. Additionally the app can be run on an android device.
 
 # Installation
-Below are our core plugins:
-* React -> npm install --save-dev @nrwl/react
-* Web (no framework frontends) -> npm install --save-dev @nrwl/web
-* Angular -> npm install --save-dev @nrwl/angular
-* Nest -> npm install --save-dev @nrwl/nest
-* Express -> npm install --save-dev @nrwl/express
-* Node -> npm install --save-dev @nrwl/node
-* There are also many community plugins you could add.
-* Using yarn install all the correct libraries and their dependencies are installed that are the right versions.
+## Frontend
+The following is required:
+* Node.js - https://nodejs.org/en/
+* React Native - https://reactnative.dev/docs/environment-setup (follow the React Native CLI QuickStart steps)
+
+## Backend
+The following needs to be installed (A list of all dependencies can be found in the root package.json. They can be installed by running 'yarn') :
+* Yarn - npm install yarn
+* Nx - npm install nx
+* Python(v3.9)
+* Docker v20.10.17 (not required if you don’t use docker for running the app)
+
+## Python
+The following python modules is required to run the different python scripts:
+* flask
+* flask-cors
+* requests
+* pandas
+* bs4
+* tensorflow
+* nltk
+* azure-cognitive-speech
 
 # Deployment/Running
-When the app is run in the emulator you should go to the user manual to find out what to do next.
-* Link to User Manual: https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/User-Manual
+There are two approaches to run the backend:
+* Build and start the docker containers based on their configured images.
+* Run ‘yarn start run api’ and run all the python services (xxx-server.py)
+
+The following ports are exposed when running the app:
+* 3333: Is used by graphql api (which includes all code under api and service for each service)
+* 5000: Is used by the summarise-text-server.py(Located in huggingface for the summariser service)
+* 5050: Is used by the speech-to-text-server.py(Located in deepspeech for the speech to text service)
+* 5550: Is used by the generate-names-server.py(Located in AI in the generate names service)
+* 5555: Is used by the embed-text-server.py (Located in semantic-search for the pdf manager service)
+
+Link to User Manual: https://github.com/COS301-SE-2022/Conversation-Catcher/wiki/User-Manual
