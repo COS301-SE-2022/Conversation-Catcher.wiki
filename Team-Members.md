@@ -19,6 +19,7 @@ Team lead for Capstone project. I was the project manager as well as an API, ser
 # James Butler - u20437863
 ## Description
 I am a final year BSc Computer Science student. I am very interested in Artificial Intelligence and Cybersecurity.
+### CV: [James Ross Butler - CV - Associate Software Developer.pdf](https://github.com/COS301-SE-2022/Conversation-Catcher/files/9881051/James.Ross.Butler.-.CV.-.Associate.Software.Developer.pdf)
 ## Accounts
 * Email: u20437863@tuks.co.za
 * LinkedIn: https://www.linkedin.com/in/james-butler-59b497239/
