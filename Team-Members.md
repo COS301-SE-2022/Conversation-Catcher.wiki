@@ -18,6 +18,8 @@ Team lead for Capstone project. I was the project manager as well as an API, ser
 # James Butler - u20437863
 ## Description
 I am a final year BSc Computer Science student. I am very interested in Artificial Intelligence and Cybersecurity.
+# CV: [Klara Meyer CV.pdf](https://github.com/COS301-SE-2022/Conversation-Catcher/files/9880472/Klara.Meyer.CV.pdf)
+
 ## Accounts
 * Email: u20437863@tuks.co.za
 * LinkedIn: https://www.linkedin.com/in/james-butler-59b497239/
@@ -39,7 +41,7 @@ I am a final year BSc Computer Science student. I am interested in Artificial In
 ## Roles during the mini project
 I fulfilled the role of business analyst during the mini project. Our team's mini project feature was Student Shorts: a social feature for students. I was responsible for doing research as well formulating the functional requirements and signing off on our feature based on my acceptance criteria. I also created all of our feature's documentation.
 ## Roles during the capstone project
-In sprint 1, I will fill the roles of designer as well as UI engineer.
+I acted as our team's designer as well as the team's UI engineer. I was also responsible for all of the AI aspects of our project and made some API's.
 
 ***
 
