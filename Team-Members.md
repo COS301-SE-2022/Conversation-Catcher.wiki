@@ -18,8 +18,6 @@ Team lead for Capstone project. I was the project manager as well as an API, ser
 # James Butler - u20437863
 ## Description
 I am a final year BSc Computer Science student. I am very interested in Artificial Intelligence and Cybersecurity.
-# CV: [Klara Meyer CV.pdf](https://github.com/COS301-SE-2022/Conversation-Catcher/files/9880472/Klara.Meyer.CV.pdf)
-
 ## Accounts
 * Email: u20437863@tuks.co.za
 * LinkedIn: https://www.linkedin.com/in/james-butler-59b497239/
@@ -34,6 +32,7 @@ During this project my role is a developer. I will be working on the UI implemen
 # Klara Meyer - u20428082
 ## Description
 I am a final year BSc Computer Science student. I am interested in Artificial Intelligence, as well as Data Science.
+### CV: [Klara Meyer CV.pdf](https://github.com/COS301-SE-2022/Conversation-Catcher/files/9880472/Klara.Meyer.CV.pdf)
 ## Accounts
 * email: u20428082@tuks.co.za<br>
 * LinkedIn: https://www.linkedin.com/in/klara-meyer-b91497239/<br>
