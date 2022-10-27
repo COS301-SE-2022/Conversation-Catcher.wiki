@@ -50,6 +50,9 @@ I acted as our team's designer as well as the team's UI engineer. I was also res
 
 ## Description
 I am a motivated final year BSc Computer Science student with a passion for code. I love solving problems and coming up with new, out of the box, solutions to problems. My interests include Artificial Intelligence, Cybersecurity and Theoretical Computing.
+### CV:
+[XanderCoetzer_CV.pdf](https://github.com/COS301-SE-2022/Conversation-Catcher/files/9881075/XanderCoetzer_CV.pdf)
+
 ## Accounts
 * email: u20465026@tuks.co.za
 * LinkedIn: https://www.linkedin.com/in/xander-coetzer-7487081b2/
