@@ -4,7 +4,8 @@
 
 # Rina Rene du Toit - u20450533 (Team Lead)
 ## Description
-I am a final year BSc Computer Science student. I am interested in Artificial Intelligence, networks and database systems.
+I am a final year BSc Computer Science student. I am interested in Artificial Intelligence, networks and database systems.<br>
+**CV:** [Rina Rene du Toit CV](https://drive.google.com/file/d/1DuCgee81ltzrHaNbCvi_iIHKdPY_GB7Z/view?usp=sharing)
 ## Accounts
 * email: u20450533@tuks.co.za<br>
 * LinkedIn: https://www.linkedin.com/in/rina-ren%C3%A9-du-toit-28ba91205/<br>
